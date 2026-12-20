@@ -29,7 +29,7 @@ export function Thanks() {
     return (
         <div className="screen thanks">
             <button className="primary" onClick={goHome}>
-                返回
+                Quay lại
             </button>
             <ul className="group group-1 hide-scrollbar">
                 {group1.map((item, index) => (

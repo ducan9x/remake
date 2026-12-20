@@ -23,7 +23,7 @@ export const FocusProvider = ({ children }: { children: ReactNode }) => {
 export const useAppFocus = () => {
     const context = useContext(FocusContext)
     if (!context) {
-        throw new Error('useAppFocus 必须在 FocusProvider 内部使用')
+        throw new Error('useAppFocus phải được dùng bên trong FocusProvider')
     }
     return context
 }

@@ -11,7 +11,7 @@
             flex: 1 0;
             justify-content: space-between;
             text-align: center;
-            min-width: 4rem;
+            min-width: 5.2rem;
             user-select: none;
             span {
                 display: flex;
@@ -23,12 +23,17 @@
                 box-sizing: border-box;
                 height: 2rem;
                 color: var(--grade-color);
+                white-space: nowrap;
+                padding: 0 0.2rem;
                 &:not(:first-child) {
                     border-top: none;
                 }
             }
+            .property {
+                font-size: 0.9rem;
+            }
             .level { 
-                font-size: 0.95rem;
+                font-size: 0.85rem;
                 background-color: var(--grade-color);
                 color: var(--base-background-color);
             }

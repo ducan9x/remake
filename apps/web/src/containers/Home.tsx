@@ -12,22 +12,22 @@ export default function Home() {
     return (
         <div className="screen home">
             <div className="title">
-                <TextSvg text="人生重开模拟器" className="main" />
-                <TextSvg text="这垃圾人生一秒也不想待了" className="sub" />
+                <TextSvg text="Nhân sinh trùng khai mô phỏng khí" className="main" />
+                <TextSvg text="Cuộc đời rác rưởi này một giây cũng không muốn ở" className="sub" />
             </div>
             <div className="controls">
                 <div>
                     <button className="primary focus" onClick={remake}>
-                        立即重开
+                        Chơi lại ngay
                     </button>
                 </div>
                 {features && (
                     <div>
                         <button className="secondary" onClick={goAchv}>
-                            成就
+                            Thành tựu
                         </button>
                         <button className="secondary" onClick={goThanks}>
-                            感谢
+                            Cảm ơn
                         </button>
                     </div>
                 )}

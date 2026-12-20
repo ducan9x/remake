@@ -62,7 +62,7 @@ export function Alloc() {
         { isActive },
     )
     const handleNext = () => {
-        if (left != 0) return // toastMsg('还有剩余点数未分配', 'alloc-toast')
+        if (left != 0) return // toastMsg('Vẫn còn điểm chưa phân bổ', 'alloc-toast')
         const achievements = start()
         toastAchvs(achievements)
     }
@@ -80,7 +80,7 @@ export function Alloc() {
                     backgroundColor={colors.info}
                 >
                     <Box justifyContent="space-between">
-                        <Text reverse>{isClassic ? '基础' : '固定'}</Text>
+                        <Text reverse>{isClassic ? 'Cơ bản' : 'Cố định'}</Text>
                         <Box width={7} justifyContent="space-between">
                             <Text reverse>[</Text>
                             <Text reverse>{base} ]</Text>
@@ -102,13 +102,13 @@ export function Alloc() {
             <Box gap={1} marginRight={2}>
                 <Box
                     flexDirection="column"
-                    width={10}
+                    width={14}
                     selected
                     selectedColor={left ? colors.error : colors.success}
                 >
                     <Box justifyContent="space-between">
                         <Text reverse>[L]E</Text>
-                        <Text reverse>剩余点</Text>
+                        <Text reverse>Điểm còn</Text>
                     </Box>
                     {!isClassic && <Box height={1}></Box>}
                     <Box justifyContent="space-between">
@@ -121,7 +121,7 @@ export function Alloc() {
                     const grade = judgeGradeByValue(key, final[key])
                     const s = breathing && selected == index
                     return (
-                        <Box key={key} flexDirection="column" width={10}>
+                        <Box key={key} flexDirection="column" width={14}>
                             <Box
                                 justifyContent="space-between"
                                 selected
@@ -154,21 +154,21 @@ export function Alloc() {
             <Box justifyContent="space-between" marginRight={2}>
                 <Box
                     selected
-                    width={26}
+                    width={32}
                     selectedColor={colors.secondary}
                     justifyContent="space-between"
                 >
                     <Text reverse>[R]andom</Text>
-                    <Text reverse>随机分配</Text>
+                    <Text reverse>Phân bổ ngẫu nhiên</Text>
                 </Box>
                 <Box
                     selected
-                    width={26}
+                    width={32}
                     selectedColor={left ? colors.error : colors.primary}
                     justifyContent="space-between"
                 >
                     <Text reverse>[↵]Enter</Text>
-                    <Text reverse>开始新人生</Text>
+                    <Text reverse>Bắt đầu cuộc đời mới</Text>
                 </Box>
             </Box>
         </Box>

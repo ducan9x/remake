@@ -54,7 +54,7 @@ export function Thanks() {
         <Box flexDirection="column">
             <Box flexShrink={0} justifyContent="space-between" selected>
                 <Text reverse>[↵]Enter</Text>
-                <Text reverse>返回</Text>
+                <Text reverse>Quay lại</Text>
             </Box>
             <Box gap={1} height="100%">
                 <ScrollView

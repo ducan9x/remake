@@ -1,11 +1,11 @@
 # Remake
 
-> 人生重开模拟器 - 控制台版
+> Nhân sinh trùng khai mô phỏng khí - bản console
 
 
 ## Play
 
-开玩
+Chơi
 
 ```shell
 npx @syaroio/remake@latest

@@ -10,39 +10,39 @@ if (import.meta.env.MODE === 'development') {
 }
 //
 export const Features = dev.features ?? 1
-// 自动模式自动点击间隔
+// Khoảng cách tự bấm ở chế độ tự động
 export const AutoInterval = dev.interval ?? 500
-// 可锁定的天赋数量
+// Số thiên phú có thể khóa
 export const LockLimit = dev.lock ?? 1
-// 名人模式重开次数限制
+// Giới hạn số lần chơi lại chế độ danh nhân
 export const ModeLimit = dev.mode ?? 10
-// 天赋选择数量限制
+// Giới hạn số thiên phú được chọn
 export const PickMax = dev.max ?? 3
-// 天赋选择最少数量限制
+// Số thiên phú tối thiểu phải chọn
 export const PickMin = dev.min ?? 3
-// 基础属性点
+// Điểm thuộc tính cơ bản
 export const BasePoints = dev.points ?? 20
-// 单项属性点最大限制
+// Giới hạn điểm tối đa mỗi thuộc tính
 export const AllocLimit = dev.allocate ?? 10
-// 默认初始快乐
+// Vui vẻ khởi đầu mặc định
 export const DefaultSpirit = dev.spirit ?? 5
-// 天赋抽取个数
+// Số thiên phú rút ra
 export const PullCount = dev.pull ?? 10
-// 名人模式抽取个数
+// Số danh nhân rút ra
 export const CharacterPullCount = dev.chara ?? 3
-// 名人模式抽取权重切线
+// Ngưỡng trọng số rút danh nhân
 export const CharacterWeightKnife = dev.knife ?? 10
-// 唯一角色生成抽卡次数限制
+// Giới hạn số lần tạo nhân vật độc nhất
 export const UniqueLimit = dev.unique ?? 10
 
-// 天赋抽取基础概率
+// Xác suất cơ bản khi rút thiên phú
 export const PullRateBase: Config['pull']['rate']['base'] = new Map([
     [0, 889],
     [1, 100],
     [2, 10],
     [3, 1],
 ])
-// 属性评级线
+// Ngưỡng xếp hạng thuộc tính
 export const JudgeLineMap = {
     age: [0, 1, 10, 18, 40, 60, 70, 80, 90, 95, 100, 500],
     summary: [0, 41, 50, 60, 80, 100, 110, 120],
@@ -56,9 +56,9 @@ export const JudgeLineMap = {
     talent: [0, 30, 60, 90],
     event: [0, 20, 40, 60],
 }
-// 可评级属性
+// Thuộc tính có thể xếp hạng
 export type Judges = keyof typeof JudgeLineMap
-// 获取属性评级
+// Lấy xếp hạng thuộc tính
 export function judge(key: Judges, value: number) {
     const arr = JudgeLineMap[key]
     for (let i = arr.length - 1; i >= 0; i--) {
@@ -66,7 +66,7 @@ export function judge(key: Judges, value: number) {
     }
     return 0
 }
-// 属性稀有度等级线
+// Ngưỡng độ hiếm thuộc tính
 export const JudgeGradeMap = {
     age: [0, 5, 7, 9],
     summary: [0, 4, 5, 6],
@@ -80,7 +80,7 @@ export const JudgeGradeMap = {
     talent: [0, 1, 2, 3],
     event: [0, 1, 2, 3],
 }
-// 获取属性稀有度
+// Lấy độ hiếm thuộc tính
 export function judgeGrade(key: Judges, level: number) {
     const arr = JudgeGradeMap[key]
     for (let i = arr.length - 1; i >= 0; i--) {
@@ -88,13 +88,13 @@ export function judgeGrade(key: Judges, level: number) {
     }
     return 0
 }
-// 根据属性值获取属性稀有度
+// Lấy độ hiếm theo giá trị thuộc tính
 export function judgeGradeByValue(key: Judges, value: number) {
     const level = judge(key, value)
     return judgeGrade(key, level)
 }
 
-// 天赋抽取概率加成
+// Cộng xác suất rút thiên phú
 export const PullRateAdditions: Config['pull']['rate']['additions'] = {
     times: value => {
         const level = judge('times', value)
@@ -106,7 +106,7 @@ export const PullRateAdditions: Config['pull']['rate']['additions'] = {
     },
 }
 
-// 权重生成器
+// Bộ sinh trọng số
 function wg(s: number, e: number) {
     const length = e - s + 1
     return Array.from(
@@ -114,9 +114,9 @@ function wg(s: number, e: number) {
         (_, i) => [s + i, Math.min(i + 1, length - i)] as const,
     )
 }
-// 唯一角色属性分配权重
+// Trọng số phân bổ thuộc tính nhân vật độc nhất
 export const UniquePropWeight = wg(0, 10)
-// 唯一角色天赋个数权重
+// Trọng số số thiên phú nhân vật độc nhất
 export const UniqueTalentWeight = wg(1, 5)
 
 export const config: Config = {

@@ -2,27 +2,27 @@ import { useCallback } from 'react'
 import { atom, useSetAtom, useAtomValue } from 'jotai'
 import type { PullOptions, PullCharaOpt, UniqueGenCfg } from '@remake/core'
 export interface Config {
-    /** 功能锁 */
+    /** Khóa tính năng */
     features: number
-    /** 游戏锁定天赋数量 */
+    /** Số thiên phú bị khóa */
     lock: number
-    /** 游戏可选天赋数量 */
+    /** Số thiên phú được chọn */
     max: number
-    /** 游戏最少选择天赋数量 */
+    /** Số thiên phú tối thiểu */
     min: number
-    /** 初始属性点 */
+    /** Điểm thuộc tính ban đầu */
     points: number
-    /** 单项属性点最大限制 */
+    /** Giới hạn điểm tối đa mỗi thuộc tính */
     allocate: number
-    /** 初始快乐 */
+    /** Vui vẻ ban đầu */
     spirit: number
-    /** 模式选择限制 */
+    /** Giới hạn chọn chế độ */
     mode: number
-    /** 天赋抽取个数 */
+    /** Số thiên phú rút ra */
     pull: PullOptions
-    /** 名人模式配置 */
+    /** Cấu hình chế độ danh nhân */
     chara: PullCharaOpt
-    /** 唯一角色限制 */
+    /** Giới hạn nhân vật độc nhất */
     unique: {
         limit: number
         config: UniqueGenCfg

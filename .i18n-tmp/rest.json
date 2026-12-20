@@ -1,0 +1,4282 @@
+[
+  {
+    "kind": "event",
+    "field": "event",
+    "text": "韩国人口直线下滑，韩国政府宣布即将启动“火种”计划。"
+  },
+  {
+    "kind": "event",
+    "field": "event",
+    "text": "为培养阳刚之气，有关专家建议禁止男性坐着小便。"
+  },
+  {
+    "kind": "event",
+    "field": "event",
+    "text": "全年所有影视作品的主角均是少数人群。"
+  },
+  {
+    "kind": "event",
+    "field": "event",
+    "text": "电商平台设立2.29购物节。至此终于全年366天全部都是购物节。"
+  },
+  {
+    "kind": "event",
+    "field": "event",
+    "text": "英国将汉语设为必修课程。"
+  },
+  {
+    "kind": "event",
+    "field": "event",
+    "text": "考古队在蒙古一带发掘出一具东晋时期马的遗骨，专家指出马的主人正是晋元帝司马睿。"
+  },
+  {
+    "kind": "event",
+    "field": "event",
+    "text": "你感觉世界日新月异，各种大事不断发生，但好像又都与你的生活无关。"
+  },
+  {
+    "kind": "event",
+    "field": "event",
+    "text": "你感觉世界日新月异，对未来无限可能的那份好奇支持着你继续活下去。"
+  },
+  {
+    "kind": "event",
+    "field": "event",
+    "text": "山东省宣布本省男性平均身高达到1米8。\n各大社交平台上所在地标注为山东省的男性账户数量激增。"
+  },
+  {
+    "kind": "event",
+    "field": "event",
+    "text": "We were no strangers to love\nYou know the rules and so do I\nA full commitments what I'm thinking of\nYou wouldn't get this from any other guy\nI just wanna tell you how I'm feeling\nGotta make you understand\nNever gonna give you up\nNever gonna let you down\nNever gonna run around and desert you\nNever gonna make you cry\nNever gonna say goodbye\nNever gonna tell a lie and hurt you\nWe've know each other for so long\nYour hearts been aching\nBut you're too shy to say it\nInside we both know what's been going on\nWe know the game and were gonna play it\nAnd if you ask me how I'm feeling\nDon't tell me youre too blind to see\nNever gonna give you up\nNever gonna let you down\nNever gonna run around and desert you\nNever gonna make you cry\nNever gonna say goodbye\nNever gonna tell a lie and hurt you\nNever gonna give you up\nNever gonna let you down\nNever gonna run around and desert you\nNever gonna make you cry\nNever gonna say goodbye\nNever gonna tell a lie and hurt you\n（Give you up. give you up）\n（Give you up, give you up）\nNever gonna give\nNever gonna give （give you up）\nNever gonna give\nNever gonna give （give you up）\nWe've know each other for so long\nYour hearts been aching\nBut you're too shy to say it\nInside we both know what's been going on\nWe know the game and were gonna play it\nI just wanna tell you how I'm feeling\nGotta make you understand\nNever gonna give you up\nNever gonna let you down\nNever gonna run around and desert you\nNever gonna make you cry\nNever gonna say goodbye\nNever gonna tell a lie and hurt you\nNever gonna give you up\nNever gonna let you down\nNever gonna run around and desert you\nNever gonna make you cry\nNever gonna say goodbye\nNever gonna tell a lie and hurt you\nNever gonna give you up\nNever gonna let you down\nNever gonna run around and desert you\nNever gonna make you cry\nNever gonna say goodbye\nNever gonna tell a lie and hurt you"
+  },
+  {
+    "kind": "event",
+    "field": "event",
+    "text": "因为得过诺贝尔奖，你被复活了。"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "随身玉佩"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "或许有护佑作用"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "红肚兜"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "小时候死亡率降低"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "生而为男"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "性别一定为男"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "生而为女"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "性别一定为女"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "动漫高手"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "入宅的可能性翻6倍"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "乐观"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "快乐+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "天赋异禀"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "初始可用属性点+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "天生抑郁"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "快乐-3"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "网络巨魔"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "快乐+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "天龙人"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你拥有北京户口"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "独生子女"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你没有兄弟姐妹"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "乡间微风"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你出生在农村"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "城中高楼"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你出生在城市"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "美籍华人"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你有美国国籍"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "家中老大"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你最受父母宠爱"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "水性良好"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "不会被淹死"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "先天免疫"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你不会得艾滋病"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "人类进化"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "所有属性+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "超凡"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "初始可用属性点+4"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "父母美貌"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "颜值+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "红颜薄命"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "颜值+2，体质-2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "属蛇"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "不会被蛇咬死"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "半神"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "所有属性+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "人中龙凤"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "天生双重性别"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "阴阳之外"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "天生无性别"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "彩虹之下"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "可能和同性交往"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "斩情证道"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "终生不恋爱结婚"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "桃花连连"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "恋爱机会提升"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "平安童年"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "12岁前父母都健在"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "宠物大师"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "宠物不会意外死亡"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "天生残疾"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "体质-2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "早产儿"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "所有属性-1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "十死无生"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "体质-10"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "家运不顺"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "家境-2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "头着地"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "智力-2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "胎教"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "智力+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "班中红人"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "和同学容易处好关系"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "骑士"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "能轻松学会骑车"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "永远的神"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "电竞天才"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "戒律"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "赌毒不沾"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "丁克"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "不生孩子"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "少数民族"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "高考+5分"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "老司机"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你和家人不会发生车祸"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "低压"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你的家人不会心脏病"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "战功"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你退伍后会当官"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "不孕不育"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你生不出孩子"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "白头偕老"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "爱人至少能活到70岁"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "神秘的小盒子"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "100岁时才能开启"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "三十而立"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "30岁时家境+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "四十不惑"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "40岁时智力+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "知天命"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "50岁时智力、快乐+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "耳顺"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "60岁时快乐+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "从心所欲"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "70岁时快乐+3"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "老当益壮"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "60岁时体质+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "鹤发童颜"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "70岁时颜值+3"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "学前启蒙"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "5岁时智力+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "十八变"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "18岁时颜值+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "迟来之财"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "90岁时家境+4"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "理财达人"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "40岁时家境+3"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "成熟"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "18岁时智力+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "形象管理"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "24岁时颜值+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "成年礼"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "18岁时快乐+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "开光之胎"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "初始可用属性点+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "天命"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "初始可用属性点+8"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "祖传药丸"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "功能不明"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "精准扶贫"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "家境为0时家境+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "乐天派"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "快乐为0时快乐+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "命悬一线"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "体质为0时体质+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "智可生财"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "若20岁时智力>8，家境+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "舔狗甚多"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "若20岁时颜值>8，快乐+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "保胎丸"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你不会胎死腹中"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "白化病"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你不会遭遇枪击"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "佛宗"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "考上哈佛大学的几率提高"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "悟道"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "智力>10时快乐+3"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "驻颜"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "体质>10时颜值+3"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "界限突破"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "体质>10时快乐+3"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "倾城"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "颜值>10时快乐+3"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "训练有方"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "智力>10时体质+3"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "相由心生"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "智力>10时颜值+3"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "智多鑫"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "智力>10时家境+3"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "灵光"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "快乐>10时其他属性+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "天启"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "快乐>10时其他属性+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "神谕"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "快乐>10时其他属性+3"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "献祭"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "初始可用属性点-2，快乐+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "幸运儿"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "初始可用属性点-3，快乐+5"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "挑战者"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "初始可用点-10"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "你不懂"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "家境>10时快乐+3"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "整容"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "家境>10时颜值+3"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "钻石健身卡"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "家境>10时体质+3"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "身残志坚"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "体质<0时其他属性+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "活死人"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "体质<0时其他属性+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "开一扇窗"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "颜值<0时其他属性+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "大额头"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "颜值-2，智力+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "痘痘脸"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "颜值-1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "潜能"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "家境<0时其他属性+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "哀兵"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "快乐<0时其他属性+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "苦痛侍僧"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "快乐<-1时其他属性+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "艰苦奋斗"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "家境<-1时其他属性+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "抖M"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "家境-2，快乐+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "海的女儿"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "颜值-2，初始可用属性点+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "进阶"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "所有属性>5时，所有属性+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "超进化"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "所有属性>5时，所有属性+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "白色胶囊"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你10岁时无事发生"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "紫色胶囊"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "跳过你的40~50岁"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "蓝色胶囊"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你20岁和30岁时无事发生"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "健康饮食"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你不吃洋快餐"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "不想罢了"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你不会上清华大学"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "挑衅"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你喜欢没事找事"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "旅行者"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你喜欢旅游"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "水仙"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你比较自恋"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "缺一门"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "无效果"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "异界来客"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你可能听到一些绝密消息"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "三胎人生"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你尽可能生三胎"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "橙色胶囊"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "跳过你的60~90岁"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "宙斯"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "参加奥赛的几率提高"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "为人民服务"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "考公务员时一定能考上"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "表现良好"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "入狱会减刑"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "小吉"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "运气稍微提升"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "天秤座"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "据说做事很公平"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "万里挑一"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你很攻"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "把握不住"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你有强迫症"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "急了急了"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "赶着投胎，不要初始属性了"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "不离不弃"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你不会离婚"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "足量"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "身高不矮"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "易胖体质"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "颜值更容易降低"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "偏见"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "种族主义者"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "左撇子"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "习惯使用左手"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "克苏鲁"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "&▓▓▓◆▓▓▓￥#▓@■.◆"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "不连续存在"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你还拥有其他人格"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "占位符"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "少一个可选天赋"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "魔法棒"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "不知道有什么用……"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "返老还童"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "可能会回到年轻的时候"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "时光倒流"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "或许时间会倒流"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "转世重修"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "渡劫失败重生"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "轮回之外"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "死后可能灵魂离体"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "贪婪"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "家境+10"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "百岁百世丸"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "某条件下所有属性+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "意外之喜"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "随机属性+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "培养爱好"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "随机属性+2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "觉醒"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "随机属性+4"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "阴间大会员"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "随机属性+8"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "蓝色转盘"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "变成随机蓝色天赋"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "紫色转盘"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "变成随机紫色天赋"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "橙色转盘"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "变成随机橙色天赋"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "阴间福袋"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "可能开出好天赋"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "轮盘赌"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "1/6几率变橙色天赋"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "死者苏生"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "加一条命"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "恶魔的交易"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "所有属性-2，加一条命"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "霸王"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "体质+4"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "国色"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "颜值+4"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "兼爱"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你很受"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "树人"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你还有别的名字"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "圆周率"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "？"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "？？？"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "白色转盘"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "变成随机白色天赋"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "连续可导"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你没有其他人格"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "绝妙的天赋"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "可惜这里写不下"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "叠加态"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "变成橙色天赋或死"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "木大"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "遗言很有名"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "高产"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "60岁时体质-2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "杠杆"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "理财天赋较高"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "物理"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "30岁时颜值-2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "阳间福袋"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "更可能开出好天赋"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "洞穴寓言"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "可能发现世界的真相"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "天赋综合判断"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "天赋不能多于5个"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "诺贝尔奖"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "得过诺贝尔奖可复活一次"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "二号橙色转盘"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "流芳"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "有悲剧时，所有属性+1"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "百世"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "随机抽一部剧"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "哈姆雷特"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "快乐-2"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "李尔王"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "麦克白"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "奥赛罗"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "仲夏夜之梦"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "快乐+114509"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "威尼斯商人"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "第十二夜"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "皆大欢喜"
+  },
+  {
+    "kind": "talent",
+    "field": "name",
+    "text": "永不言弃"
+  },
+  {
+    "kind": "talent",
+    "field": "description",
+    "text": "你永远不会放弃"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "既视感"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "重开10次"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "孟婆愁"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "重开50次"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "所有人都是我"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "重开200次"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "Rewrite"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "重开500次"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "老了老了"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "活到80岁"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "寿比南山"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "活到90岁"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "他"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "活到100岁"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "劫难"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "活到500岁"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "虚假的天空"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "飞升仙界"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "世界一心"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "悟出天道"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "执念"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "转世后飞升"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "倒霉修士"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "转世后被车撞死"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "革命家"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "悟透马克思主义"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "这是什么"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "学会魔法"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "迷信"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "被玉佩救一命"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "颜值大于10"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "天才"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "智力大于10"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "超人"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "体质大于10"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "资本家"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "家境大于10"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "无忧"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "快乐大于10"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "倾国"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "颜值大于12"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "非人"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "智力大于12"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "无敌手"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "体质大于12"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "首富"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "家境大于12"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "命运钟爱"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "快乐大于12"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "仙王"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "体质大于2500"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "无我"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "快乐大于20"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "下凡"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "颜值大于20"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "道祖"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "智力大于1000"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "萌萌二次元"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "成为萌二"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "见世面"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "随父母进城务工"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "糟糕"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "被绑架了"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "因为你才是"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "上王者"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "大佬"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "当上女装主播"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "大宗师"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "学会养生"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "社会悲剧"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "被活埋"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "甜甜花酿鸟"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "吃鸟肉"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "为了生活"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "嫁给程序员"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "天外来客"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "被外星人抓走"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "都没"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "天生无性"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "都有"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "天生双性"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "好学生"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "成为三好标兵"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "门萨会员"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "IQ测试140以上"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "好运来"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "彩票中奖"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "学习困难"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "留级"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "我们是冠军"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "多次电竞夺冠"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "载入"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "夺得奥运金牌"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "史册"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "打破世界纪录"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "偏要试试"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "翻墙摔死"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "莽撞"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "被黑社会打死"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "黑暗"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "被判处死刑"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "小官"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "当上村委书记"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "入伍"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "当兵"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "安详"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "睡梦中离世"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "山海经"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "去西藏和夏威夷"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "卧床"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "瘫痪"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "落泪"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "得到小师妹戒指"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "妖孽"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "成为亲传弟子"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "不可能"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "反杀元婴大能"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "掌控混沌"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "悟出混沌大道"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "婆罗门"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "成为动漫婆罗门"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "吃啥补啥"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "购买一份大脑"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "天灾"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "见证9级地震"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "伟大时刻"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "见证台湾回归"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "告一段落"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "见证新冠清零"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "川建国"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "特朗普革命成功"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "二等奖"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "中奖电冰箱"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "一等奖"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "中奖七日游"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "江南皮革厂"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "工厂倒闭了"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "速通玩家"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "你活了0岁"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "斗牛士"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "学会西班牙语"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "爆头"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "被枪击"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "是人吗"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "躲过子弹"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "小歌星"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "唱歌比赛第一"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "小天文家"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "得到天文望远镜"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "霓虹人"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "学会日语"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "培养爱心"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "认养一只金鱼"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "小侦探"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "寻找枪击凶手"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "未名湖"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "上了北大"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "佛了"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "上了哈佛"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "卷王"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "拿到奖学金"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "人生赢家"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "成为世界首富"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "麻了"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "上了MIT"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "丑闻"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "孩子被退学"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "冬眠"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "死后冷冻尸体"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "学王"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "发表一作NATURE"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "巅峰"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "获得诺贝尔奖"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "宇宙真理"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "发现大统一模型"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "女权主义"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "参与女权活动"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "摆烂"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "看到某条摆烂消息"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "开挂"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "捡到破碎仙器"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "响应号召"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "你生了三胎"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "虫洞"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "遇到时空错乱"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "VTB"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "当上虚拟主播"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "这下废了"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "测试结果INFP"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "鄙视链顶点"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "测试结果INTJ"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "花样年华"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "被评为班花"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "草样年华"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "被评为校草"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "没毛病"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "品尝去肉牛肉面"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "黑暗料理"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "品尝任意怪食物"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "众神"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "夺得奥赛金牌"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "神童"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "考上少年班"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "海王"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "一年多次恋爱"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "为公"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "考上公务员"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "眼中钉"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "年会上抽到大奖"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "从头再来"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "创业失败"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "懒得动"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "养了只乌龟"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "失误"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "拍戏时意外死亡"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "自作自受"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "入狱"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "规则"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "因怀孕被辞退"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "航天梦"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "上太空旅行"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "无限能源"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "电力免费"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "新人类"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "你在大脑植入芯片"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "废人"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "沉迷虚拟世界"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "真相？"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "被世界审判"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "终极"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "见证我国共产"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "废土"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "世界毁于核战争"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "拓荒者"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "人类殖民地外"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "刷刷刷"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "集齐橙色天赋"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "逼疯"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "san值归零而死"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "记忆呢？"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "你有其他人格"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "上路"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "考取驾照"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "上天"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "买了飞车"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "少儿不宜"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "你恶堕了"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "信条"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "遇到时光倒流"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "又重开了"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "穿越到异世界"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "（2/2）"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "完成2次乳法"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "只通一窍"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "仅留一个天赋位"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "跳跳跳"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "选过所有胶囊"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "冲浪大手"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "用过各种APP"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "归乡"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "美籍出身回国"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "白发送黑发"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "孩子去世"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "家徒四壁"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "家境小于0"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "生不如死"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "体质小于0"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "回头率拉满"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "颜值小于0"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "智力障碍"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "智力小于0"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "网抑云"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "快乐小于0"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "一无所有"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "家境小于-2"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "不会没死吧"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "体质小于-2"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "上新闻"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "颜值小于-2"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "动物"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "智力小于-2"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "绝望"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "快乐小于-2"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "为人师表"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "当上老师"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "圣骑士"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "学会骑自行车"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "传奇人物"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "总评超过120"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "不可思议"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "总评超过150"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "大能者"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "总评超过4000"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "无上存在"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "总评超过10000"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "太古仙传"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "突破到净息境"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "嫁衣"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "被夺舍"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "破碎虚空"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "撕裂世界之壁"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "不祥之胎"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "总评小于0"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "登仙"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "达到羽化境"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "千世"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "踏入凡尘期"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "星生"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "达到星尘境"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "前前前世"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "得到自己留下的法门"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "关我啥事"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "按下某个按钮"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "实现梦想"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "开一家二次元公司"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "你是我的了"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "夺舍成功"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "孽魂"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "被炼进魂幡里"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "薅羊毛专家"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "有会员，所以急着投胎"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "上当了"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "太贪婪而被骗"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "经 典 老 歌"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "自 投 罗 网"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "莎比"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "集齐四大悲剧"
+  },
+  {
+    "kind": "achievement",
+    "field": "name",
+    "text": "死了但没完全死"
+  },
+  {
+    "kind": "achievement",
+    "field": "description",
+    "text": "死而复生"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "秦始皇"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "孔子"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "老子"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "庄子"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "白起"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "姜子牙"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "刘邦"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "项羽"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "王莽"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "曹操"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "诸葛亮"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "周瑜"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "吕布"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "董卓"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "李白"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "孙策"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "杜甫"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "司马迁"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "武则天"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "玄奘"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "李世民"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "司马睿"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "苏轼"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "李清照"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "包拯"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "岳飞"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "成吉思汗"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "纣王"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "妲己"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "郑和"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "李时珍"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "张仲景"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "朱元璋"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "康熙"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "和珅"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "乾隆"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "纳兰性德"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "墨子"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "鲁班"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "朱熹"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "屈原"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "刘禅"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "祖冲之"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "吴道子"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "慈禧"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "张道陵"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "鬼谷子"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "鲁迅"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "刘秀"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "蔡伦"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "肯尼迪"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "特朗普"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "海伦凯勒"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "洛夫克拉夫特"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "爱因斯坦"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "牛顿"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "莱布尼茨"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "薛定谔"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "费马"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "冯诺依曼"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "欧拉"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "阿基米德"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "伽利略"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "普朗克"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "达尔文"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "特斯拉"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "爱迪生"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "斯大林"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "希特勒"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "柏拉图"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "亚里士多德"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "康德"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "尼采"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "卡文迪许"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "拿破仑"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "麦哲伦"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "诺贝尔"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "霍金"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "玛丽居里"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "波伏娃"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "马克思"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "福柯"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "凯撒"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "贝多芬"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "毕加索"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "达芬奇"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "阿育王"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "门捷列夫"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "南丁格尔"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "甘地"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "莎士比亚"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "艾斯利"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "织田信长"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "马克吐温"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "迪士尼"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "卡尔达诺"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "伽罗瓦"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "拉马努金"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "戴安娜"
+  },
+  {
+    "kind": "character",
+    "field": "name",
+    "text": "路易十六"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "买正版游戏，就是在给自己向往的世界投资。"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "我是嘉然小姐的狗"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "脑洞，记录每个人的灵感。"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "Bronies,bronies everywhere."
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "生活可以失去很多，但沙雕不能丢失。愿快乐长存"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "感谢你们为世界带来一些欢乐"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "如果可以，请拾起年少时的幻想与疯狂，那是生活不曾亏待于我们的证明"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "作者真给力，游戏真稀奇"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "我年轻的时候，也曾快马加鞭，看尽长安花。一一jx3金主"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "特别感谢媳妇对我事业的支持。"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "若真的可以重来，那这次人生的意义不就变了吗？"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "祝国内各位有梦想的独立游戏制作人一切顺利"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "不吃香菜，多麻多辣，谢谢"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "人活着就是为了小忍！！"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "我们来玩一个游戏，规则是:不要看这条特别感谢 → 你输了。"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "“愿和憨憨的一生可以“白头偕老”最后可以在“睡梦中牵着手安祥的离开这个世界”！并在下辈子保留“白头偕老”这个特性！"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "游戏可以重开，人生再无重来。\n"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "兄弟二人可否考虑创业，我给你们拉投资"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "世界上唯一的英雄主义，就是看清现实之后仍旧热爱生活！活着无法重来，那就尽全力过好剩余的人生"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "优秀的创意和作品值得被大家认识！作者加油！"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "感谢你们的创意。"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "希望独立游戏势头越来越好"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "这不比抽奖好玩？"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "看似简单，创意不易。支持原创，走向远方"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "支持国产游戏，吾辈义不容辞！————读完本科自称硕士的沙雕的高质量网友"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "我知道我们没有缘分，这也不是我想要的结果，事与愿违，曾经我们都想好好的，即使现在我也是想要跟你好好的，虽然你看不见，但还是想留下这么一句话（可能会有人看到会觉得挺可笑的 确实挺幼稚的）十年的恋情，不希望给你带来生活的压力， 希望你快快乐乐的 这也是我一直给你说的 也是一直希望的—GQQ"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "希望大家多多养猫，领养代替购买。"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "【前排征婚】"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "游戏可以无限重开，可惜人生不能——活着吧，活着总比死了强。"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "如果可以的话希望人生重开后还能遇到你们"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "姬子，不论重生多长次，我都等你回来。"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "为策划的脑洞和程序的脑细胞+发际线，干杯！"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "策划让我写一句话"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "If what you need didn't exist. just create it."
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "加拿大刘亦菲Regina"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "功夫不负有心人，8小时的执念，转世飞升，修仙之路漫漫，望道友们不要放弃"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "祝愿游戏越做越好！"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "游戏可以无数次重来，但人生不行"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "希望文字游戏越做越好 希望策划多多加班"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "希望游戏越做越好，Fight！"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "多多支持国产游戏加油"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "2.71 8281 8284 5904"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "加油呀小德，期待你的游戏大放异彩的那一天"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "带带弟弟传播学"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "平平安安发大财"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "请你们吃一些有肉的"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "我喜欢吉林大学生命科学学院的袁嘉蔚！"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "游戏很有创意，也感觉很有深度加油吧，看好你们"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "缅怀过去，把握现在，展望未来"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "好好面对你那操蛋的人生。"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "如果真能重来的话……"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "来自S8B515宿舍的支持😉"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "人不如意十八九"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "挺好玩的小游戏"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "聊表心意"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "多多完善"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "  "
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "社畜一枚，玩着你们的游戏睡着了，我做了一个梦，这个梦真的很美，谢谢"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "搞死我了"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "花生、饮料、矿泉水！前边的腿让一让！"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "我爱你，但是我决定放弃你"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "杨咩咩同学，重生千百万次，只为与你重逢"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "乍玩挺有意思的，但是缺乏内容，难以长久。"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "人生不要从来，但是幻想和梦想缺一不可"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "做个人吧"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "十年了，王新慧，别来无恙？"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "人生如戏，戏如人生。"
+  },
+  {
+    "kind": "thanks",
+    "field": "comment",
+    "text": "北京团队诚聘java、区块链相关工程师，加入我们吧！你的人生何须重开？"
+  }
+]

@@ -13,7 +13,7 @@ function LogTalent({ id }: { id: number }) {
     const { name, description, grade } = talents.get(id)!
     return (
         <li className={`grade-${grade}`}>
-            <span className="tag font-mono">[天赋]</span>
+            <span className="tag font-mono">[Thiên phú]</span>
             <span className="name">{name}</span>
             <span className="description">{description}</span>
         </li>
@@ -61,7 +61,7 @@ function LogAchievement({ id }: { id: number }) {
     const { name, description, grade } = achievements.get(id)!
     return (
         <li className={`grade-${grade}`}>
-            <span className="tag font-mono">[成就]</span>
+            <span className="tag font-mono">[Thành tựu]</span>
             <span className="name">{name}</span>
             <span className="description">{description}</span>
         </li>
@@ -77,7 +77,7 @@ function LogAchievements({ items }: { items: number[] }) {
 function Log({ log, index }: { log: Log; index: number }) {
     return (
         <li className="log">
-            <span className="age font-mono">{log.age}岁</span>
+            <span className="age font-mono">{log.age} tuổi</span>
             <div className="content">
                 <LogTalents items={log.talents} />
                 <LogEvents items={log.events} index={index} />
@@ -191,12 +191,12 @@ export function Play() {
             <div className="controls">
                 {!ended && (
                     <button className="primary" onClick={() => setAuto(!auto)}>
-                        {auto ? '关闭自动' : '开启自动'}
+                        {auto ? 'Tắt tự động' : 'Bật tự động'}
                     </button>
                 )}
                 {ended && (
                     <button className="primary" onClick={handleGotoSummary}>
-                        人生总结
+                        Tổng kết cuộc đời
                     </button>
                 )}
             </div>

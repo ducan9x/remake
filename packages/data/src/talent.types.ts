@@ -1,4 +1,4 @@
-/** 天赋稀有度 */
+/** Độ hiếm thiên phú */
 export enum TalentGrade {
     White = 0,
     Blue = 1,
@@ -6,63 +6,63 @@ export enum TalentGrade {
     Orange = 3,
 }
 
-/** 天赋效果 */
+/** Hiệu ứng thiên phú */
 export type TalentEffect = {
-    /** 额外家境 */
+    /** Gia thế thêm */
     readonly MNY?: number
-    /** 额外体质 */
+    /** Thể chất thêm */
     readonly STR?: number
-    /** 额外智力 */
+    /** Trí tuệ thêm */
     readonly INT?: number
-    /** 额外颜值 */
+    /** Nhan sắc thêm */
     readonly CHR?: number
-    /** 额外快乐 */
+    /** Vui vẻ thêm */
     readonly SPR?: number
-    /** 额外随机属性 */
+    /** Thuộc tính ngẫu nhiên thêm */
     readonly RND?: number
 }
 
-/** 权重天赋 */
+/** Thiên phú có trọng số */
 export type TalentWithWeight = [number, number]
 
-/** 指定列表盲盒 */
+/** Hộp mù danh sách chỉ định */
 export type TalentReplacementTalent = {
     talent: TalentWithWeight[]
     grade?: never
 }
 
-/** 指定稀有度盲盒 */
+/** Hộp mù độ hiếm chỉ định */
 export type TalentReplacementGrade = {
     grade: TalentGrade
     talent?: never
 }
 
-/** 天赋盲盒 */
+/** Hộp mù thiên phú */
 export type TalentReplacement = TalentReplacementTalent | TalentReplacementGrade
 
-/** 天赋 */
+/** Thiên phú */
 export type Talent = {
-    /** 序号 */
+    /** Số thứ tự */
     readonly id: number
-    /** 天赋名 */
+    /** Tên thiên phú */
     readonly name: string
-    /** 天赋描述 */
+    /** Mô tả thiên phú */
     readonly description: string
-    /** 天赋触发条件 */
+    /** Điều kiện kích hoạt thiên phú */
     readonly condition?: string
-    /** 天赋稀有度 */
+    /** Độ hiếm thiên phú */
     readonly grade: TalentGrade
-    /** 天赋效果 */
+    /** Hiệu ứng thiên phú */
     readonly effect?: TalentEffect
-    /** 专属天赋 */
+    /** Thiên phú độc quyền */
     readonly exclusive?: boolean
-    /** 初始可用属性点调整 */
+    /** Điều chỉnh điểm thuộc tính ban đầu */
     readonly points?: number
-    /** 互斥天赋 */
+    /** Thiên phú loại trừ */
     readonly exclude?: number[]
-    /** 天赋盲盒 */
+    /** Hộp mù thiên phú */
     readonly replacement?: TalentReplacement
-    /** 天赋触发上限 */
+    /** Giới hạn kích hoạt thiên phú */
     readonly max: number
 }
 // @vt-types-end

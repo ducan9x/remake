@@ -46,20 +46,20 @@ function Unique({ selected, picker }: UniqueProps) {
             className={`character ${selected ? 'selected' : ''}`}
             onClick={picker}
         >
-            <span className="name">独一无二的我</span>
+            <span className="name">Tôi độc nhất vô nhị</span>
             {unique && <Details detail={unique} />}
             {!unique && (
                 <div className="chara-details generator">
                     <ul>
-                        <li>6000万玩家中独一无二的角色卡</li>
-                        <li>所有属性 所有天赋 随机生成</li>
-                        <li>每人只能生成一次</li>
+                        <li>Thẻ nhân vật độc nhất trong 60 triệu người chơi</li>
+                        <li>Mọi thuộc tính và thiên phú đều được tạo ngẫu nhiên</li>
+                        <li>Mỗi người chỉ được tạo một lần</li>
                     </ul>
                     <button
                         className="primary focus"
                         onClick={() => generator()}
                     >
-                        生成唯一角色
+                        Tạo nhân vật độc nhất
                     </button>
                 </div>
             )}
@@ -92,8 +92,8 @@ export function Chara() {
     const submit = useCharaSubmit()
     const handleSubmit = () => {
         if (ready) return submit(picked)
-        if (!picked) toastMsg('请先选择角色', 'chara-toast-pick')
-        else toastMsg('请先生成唯一角色', 'chara-toast-unique')
+        if (!picked) toastMsg('Hãy chọn nhân vật trước', 'chara-toast-pick')
+        else toastMsg('Hãy tạo nhân vật độc nhất trước', 'chara-toast-unique')
     }
     const ready = picked && (picked.type === 'unique' ? !!u : true)
     return (
@@ -116,13 +116,13 @@ export function Chara() {
             </ul>
             <div className="controls">
                 <button className="secondary" onClick={puller}>
-                    都不是
+                    Không phải ai cả
                 </button>
                 <button
                     className={ready ? 'primary' : 'error'}
                     onClick={handleSubmit}
                 >
-                    开始新人生
+                    Bắt đầu cuộc đời mới
                 </button>
             </div>
         </div>

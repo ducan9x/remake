@@ -63,7 +63,7 @@
         > ul {
             flex: 1 0;
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr));
             gap: 0.5rem;
             box-sizing: border-box;
             > li.achievement {
@@ -71,26 +71,35 @@
                 display: flex;
                 flex-direction: column;
                 align-items: center;
+                justify-content: center;
                 color: var(--grade-color);
                 border: 0.0625rem solid var(--grade-color);
-                padding: 0 0.0625rem;
+                padding: 0.3rem 0.35rem;
                 box-sizing: border-box;
                 transform-style: preserve-3d;
                 position: relative;
                 user-select: none;
+                min-height: 4.2rem;
                 >.name {
                     font-weight: bold;
-                    font-size: 1.2rem;
-                    height: 2rem;
+                    font-size: 1.05rem;
+                    min-height: 1.6rem;
+                    height: auto;
                     display: flex;
                     align-items: center;
                     justify-content: center;
+                    text-align: center;
+                    line-height: 1.2;
                 }
                 >.description {
-                    height: 1.5rem;
+                    min-height: 1.5rem;
+                    height: auto;
                     display: flex;
                     align-items: center;
                     justify-content: center;
+                    text-align: center;
+                    font-size: 0.8rem;
+                    line-height: 1.2;
                 }
                 &::before{
                     content: '';

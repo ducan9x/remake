@@ -1,0 +1,1002 @@
+[
+  {
+    "$id": "01",
+    "name": "秦始皇",
+    "property:CHR": "2",
+    "property:INT": "6",
+    "property:STR": "2",
+    "property:MNY": "10",
+    "talent[]": null,
+    "_row": 3
+  },
+  {
+    "$id": "02",
+    "name": "孔子",
+    "property:CHR": "2",
+    "property:INT": "6",
+    "property:STR": "5",
+    "property:MNY": "7",
+    "talent[]": "1053",
+    "_row": 4
+  },
+  {
+    "$id": "03",
+    "name": "老子",
+    "property:CHR": "1",
+    "property:INT": "7",
+    "property:STR": "5",
+    "property:MNY": "7",
+    "talent[]": null,
+    "_row": 5
+  },
+  {
+    "$id": "04",
+    "name": "庄子",
+    "property:CHR": "2",
+    "property:INT": "7",
+    "property:STR": "5",
+    "property:MNY": "6",
+    "talent[]": null,
+    "_row": 6
+  },
+  {
+    "$id": "05",
+    "name": "白起",
+    "property:CHR": "1",
+    "property:INT": "6",
+    "property:STR": "7",
+    "property:MNY": "6",
+    "talent[]": null,
+    "_row": 7
+  },
+  {
+    "$id": "06",
+    "name": "姜子牙",
+    "property:CHR": "2",
+    "property:INT": "10",
+    "property:STR": "7",
+    "property:MNY": "1",
+    "talent[]": null,
+    "_row": 8
+  },
+  {
+    "$id": "07",
+    "name": "刘邦",
+    "property:CHR": "4",
+    "property:INT": "4",
+    "property:STR": "6",
+    "property:MNY": "3",
+    "talent[]": "1022",
+    "_row": 9
+  },
+  {
+    "$id": "08",
+    "name": "项羽",
+    "property:CHR": "3",
+    "property:INT": "2",
+    "property:STR": "8",
+    "property:MNY": "7",
+    "talent[]": null,
+    "_row": 10
+  },
+  {
+    "$id": "09",
+    "name": "王莽",
+    "property:CHR": "4",
+    "property:INT": "7",
+    "property:STR": "4",
+    "property:MNY": "7",
+    "talent[]": "1109",
+    "_row": 11
+  },
+  {
+    "$id": "10",
+    "name": "曹操",
+    "property:CHR": "2",
+    "property:INT": "7",
+    "property:STR": "4",
+    "property:MNY": "7",
+    "talent[]": null,
+    "_row": 12
+  },
+  {
+    "$id": "11",
+    "name": "诸葛亮",
+    "property:CHR": "6",
+    "property:INT": "10",
+    "property:STR": "4",
+    "property:MNY": "4",
+    "talent[]": null,
+    "_row": 13
+  },
+  {
+    "$id": "12",
+    "name": "周瑜",
+    "property:CHR": "8",
+    "property:INT": "8",
+    "property:STR": "8",
+    "property:MNY": "8",
+    "talent[]": null,
+    "_row": 14
+  },
+  {
+    "$id": "13",
+    "name": "吕布",
+    "property:CHR": "6",
+    "property:INT": "1",
+    "property:STR": "9",
+    "property:MNY": "4",
+    "talent[]": "1038",
+    "_row": 15
+  },
+  {
+    "$id": "14",
+    "name": "董卓",
+    "property:CHR": "0",
+    "property:INT": "6",
+    "property:STR": "6",
+    "property:MNY": "6",
+    "talent[]": null,
+    "_row": 16
+  },
+  {
+    "$id": "15",
+    "name": "李白",
+    "property:CHR": "6",
+    "property:INT": "6",
+    "property:STR": "6",
+    "property:MNY": "6",
+    "talent[]": null,
+    "_row": 17
+  },
+  {
+    "$id": "16",
+    "name": "孙策",
+    "property:CHR": "5",
+    "property:INT": "5",
+    "property:STR": "5",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 18
+  },
+  {
+    "$id": "17",
+    "name": "杜甫",
+    "property:CHR": "5",
+    "property:INT": "6",
+    "property:STR": "5",
+    "property:MNY": "4",
+    "talent[]": null,
+    "_row": 19
+  },
+  {
+    "$id": "18",
+    "name": "司马迁",
+    "property:CHR": "3",
+    "property:INT": "5",
+    "property:STR": "4",
+    "property:MNY": "7",
+    "talent[]": "1090",
+    "_row": 20
+  },
+  {
+    "$id": "19",
+    "name": "武则天",
+    "property:CHR": "3",
+    "property:INT": "7",
+    "property:STR": "7",
+    "property:MNY": "7",
+    "talent[]": "1004",
+    "_row": 21
+  },
+  {
+    "$id": "20",
+    "name": "玄奘",
+    "property:CHR": "5",
+    "property:INT": "6",
+    "property:STR": "5",
+    "property:MNY": "5",
+    "talent[]": "1073",
+    "_row": 22
+  },
+  {
+    "$id": "21",
+    "name": "李世民",
+    "property:CHR": "4",
+    "property:INT": "6",
+    "property:STR": "5",
+    "property:MNY": "7",
+    "talent[]": "1142",
+    "_row": 23
+  },
+  {
+    "$id": "22",
+    "name": "司马睿",
+    "property:CHR": "1",
+    "property:INT": "5",
+    "property:STR": "4",
+    "property:MNY": "10",
+    "talent[]": null,
+    "_row": 24
+  },
+  {
+    "$id": "23",
+    "name": "苏轼",
+    "property:CHR": "4",
+    "property:INT": "6",
+    "property:STR": "5",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 25
+  },
+  {
+    "$id": "24",
+    "name": "李清照",
+    "property:CHR": "6",
+    "property:INT": "5",
+    "property:STR": "4",
+    "property:MNY": "7",
+    "talent[]": null,
+    "_row": 26
+  },
+  {
+    "$id": "25",
+    "name": "包拯",
+    "property:CHR": "1",
+    "property:INT": "8",
+    "property:STR": "5",
+    "property:MNY": "6",
+    "talent[]": "1119",
+    "_row": 27
+  },
+  {
+    "$id": "26",
+    "name": "岳飞",
+    "property:CHR": "5",
+    "property:INT": "6",
+    "property:STR": "8",
+    "property:MNY": "3",
+    "talent[]": null,
+    "_row": 28
+  },
+  {
+    "$id": "27",
+    "name": "成吉思汗",
+    "property:CHR": "2",
+    "property:INT": "4",
+    "property:STR": "6",
+    "property:MNY": "8",
+    "talent[]": null,
+    "_row": 29
+  },
+  {
+    "$id": "28",
+    "name": "纣王",
+    "property:CHR": "4",
+    "property:INT": "6",
+    "property:STR": "8",
+    "property:MNY": "10",
+    "talent[]": null,
+    "_row": 30
+  },
+  {
+    "$id": "29",
+    "name": "妲己",
+    "property:CHR": "8",
+    "property:INT": "5",
+    "property:STR": "5",
+    "property:MNY": "2",
+    "talent[]": "1070",
+    "_row": 31
+  },
+  {
+    "$id": "30",
+    "name": "郑和",
+    "property:CHR": "2",
+    "property:INT": "5",
+    "property:STR": "6",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 32
+  },
+  {
+    "$id": "31",
+    "name": "李时珍",
+    "property:CHR": "4",
+    "property:INT": "6",
+    "property:STR": "5",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 33
+  },
+  {
+    "$id": "32",
+    "name": "张仲景",
+    "property:CHR": "4",
+    "property:INT": "6",
+    "property:STR": "6",
+    "property:MNY": "4",
+    "talent[]": null,
+    "_row": 34
+  },
+  {
+    "$id": "33",
+    "name": "朱元璋",
+    "property:CHR": "1",
+    "property:INT": "6",
+    "property:STR": "3",
+    "property:MNY": "0",
+    "talent[]": null,
+    "_row": 35
+  },
+  {
+    "$id": "34",
+    "name": "康熙",
+    "property:CHR": "2",
+    "property:INT": "5",
+    "property:STR": "5",
+    "property:MNY": "10",
+    "talent[]": null,
+    "_row": 36
+  },
+  {
+    "$id": "35",
+    "name": "和珅",
+    "property:CHR": "2",
+    "property:INT": "8",
+    "property:STR": "5",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 37
+  },
+  {
+    "$id": "36",
+    "name": "乾隆",
+    "property:CHR": "2",
+    "property:INT": "5",
+    "property:STR": "7",
+    "property:MNY": "10",
+    "talent[]": null,
+    "_row": 38
+  },
+  {
+    "$id": "37",
+    "name": "纳兰性德",
+    "property:CHR": "4",
+    "property:INT": "6",
+    "property:STR": "3",
+    "property:MNY": "7",
+    "talent[]": null,
+    "_row": 39
+  },
+  {
+    "$id": "38",
+    "name": "墨子",
+    "property:CHR": "2",
+    "property:INT": "7",
+    "property:STR": "6",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 40
+  },
+  {
+    "$id": "39",
+    "name": "鲁班",
+    "property:CHR": "3",
+    "property:INT": "6",
+    "property:STR": "6",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 41
+  },
+  {
+    "$id": "40",
+    "name": "朱熹",
+    "property:CHR": "2",
+    "property:INT": "6",
+    "property:STR": "6",
+    "property:MNY": "6",
+    "talent[]": null,
+    "_row": 42
+  },
+  {
+    "$id": "41",
+    "name": "屈原",
+    "property:CHR": "5",
+    "property:INT": "5",
+    "property:STR": "7",
+    "property:MNY": "7",
+    "talent[]": null,
+    "_row": 43
+  },
+  {
+    "$id": "42",
+    "name": "刘禅",
+    "property:CHR": "3",
+    "property:INT": "4",
+    "property:STR": "5",
+    "property:MNY": "8",
+    "talent[]": "1117",
+    "_row": 44
+  },
+  {
+    "$id": "43",
+    "name": "祖冲之",
+    "property:CHR": "3.1415926",
+    "property:INT": "3.1415926",
+    "property:STR": "3.1415926",
+    "property:MNY": "3.1415926",
+    "talent[]": null,
+    "_row": 45
+  },
+  {
+    "$id": "44",
+    "name": "吴道子",
+    "property:CHR": "5",
+    "property:INT": "6",
+    "property:STR": "7",
+    "property:MNY": "2",
+    "talent[]": null,
+    "_row": 46
+  },
+  {
+    "$id": "45",
+    "name": "慈禧",
+    "property:CHR": "7",
+    "property:INT": "3",
+    "property:STR": "5",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 47
+  },
+  {
+    "$id": "46",
+    "name": "张道陵",
+    "property:CHR": "2",
+    "property:INT": "6",
+    "property:STR": "7",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 48
+  },
+  {
+    "$id": "47",
+    "name": "鬼谷子",
+    "property:CHR": "1",
+    "property:INT": "10",
+    "property:STR": "5",
+    "property:MNY": "4",
+    "talent[]": null,
+    "_row": 49
+  },
+  {
+    "$id": "48",
+    "name": "鲁迅",
+    "property:CHR": "5",
+    "property:INT": "6",
+    "property:STR": "4",
+    "property:MNY": "5",
+    "talent[]": "2004",
+    "_row": 50
+  },
+  {
+    "$id": "49",
+    "name": "刘秀",
+    "property:CHR": "5",
+    "property:INT": "6",
+    "property:STR": "7",
+    "property:MNY": "7",
+    "talent[]": null,
+    "_row": 51
+  },
+  {
+    "$id": "50",
+    "name": "蔡伦",
+    "property:CHR": "5",
+    "property:INT": "5",
+    "property:STR": "5",
+    "property:MNY": "5",
+    "talent[]": "2013",
+    "_row": 52
+  },
+  {
+    "$id": "51",
+    "name": "肯尼迪",
+    "property:CHR": "6",
+    "property:INT": "6",
+    "property:STR": "3",
+    "property:MNY": "7",
+    "talent[]": "1072",
+    "_row": 53
+  },
+  {
+    "$id": "52",
+    "name": "特朗普",
+    "property:CHR": "8",
+    "property:INT": "5",
+    "property:STR": "7",
+    "property:MNY": "8",
+    "talent[]": "1108",
+    "_row": 54
+  },
+  {
+    "$id": "53",
+    "name": "海伦凯勒",
+    "property:CHR": "5",
+    "property:INT": "5",
+    "property:STR": "4",
+    "property:MNY": "6",
+    "talent[]": null,
+    "_row": 55
+  },
+  {
+    "$id": "54",
+    "name": "洛夫克拉夫特",
+    "property:CHR": "7",
+    "property:INT": "6",
+    "property:STR": "3",
+    "property:MNY": "4",
+    "talent[]": null,
+    "_row": 56
+  },
+  {
+    "$id": "55",
+    "name": "爱因斯坦",
+    "property:CHR": "5",
+    "property:INT": "9",
+    "property:STR": "5",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 57
+  },
+  {
+    "$id": "56",
+    "name": "牛顿",
+    "property:CHR": "3",
+    "property:INT": "8",
+    "property:STR": "5",
+    "property:MNY": "4",
+    "talent[]": null,
+    "_row": 58
+  },
+  {
+    "$id": "57",
+    "name": "莱布尼茨",
+    "property:CHR": "3",
+    "property:INT": "7",
+    "property:STR": "5",
+    "property:MNY": "7",
+    "talent[]": null,
+    "_row": 59
+  },
+  {
+    "$id": "58",
+    "name": "薛定谔",
+    "property:CHR": "6",
+    "property:INT": "7",
+    "property:STR": "5",
+    "property:MNY": "6",
+    "talent[]": null,
+    "_row": 60
+  },
+  {
+    "$id": "59",
+    "name": "费马",
+    "property:CHR": "4",
+    "property:INT": "8",
+    "property:STR": "6",
+    "property:MNY": "8",
+    "talent[]": null,
+    "_row": 61
+  },
+  {
+    "$id": "60",
+    "name": "冯诺依曼",
+    "property:CHR": "1",
+    "property:INT": "10",
+    "property:STR": "4",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 62
+  },
+  {
+    "$id": "61",
+    "name": "欧拉",
+    "property:CHR": "4",
+    "property:INT": "8",
+    "property:STR": "5",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 63
+  },
+  {
+    "$id": "62",
+    "name": "阿基米德",
+    "property:CHR": "3",
+    "property:INT": "7",
+    "property:STR": "5",
+    "property:MNY": "7",
+    "talent[]": null,
+    "_row": 64
+  },
+  {
+    "$id": "63",
+    "name": "伽利略",
+    "property:CHR": "3",
+    "property:INT": "7",
+    "property:STR": "5",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 65
+  },
+  {
+    "$id": "64",
+    "name": "普朗克",
+    "property:CHR": "9",
+    "property:INT": "7",
+    "property:STR": "6",
+    "property:MNY": "6",
+    "talent[]": null,
+    "_row": 66
+  },
+  {
+    "$id": "65",
+    "name": "达尔文",
+    "property:CHR": "1",
+    "property:INT": "6",
+    "property:STR": "5",
+    "property:MNY": "6",
+    "talent[]": null,
+    "_row": 67
+  },
+  {
+    "$id": "66",
+    "name": "特斯拉",
+    "property:CHR": "4",
+    "property:INT": "8",
+    "property:STR": "5",
+    "property:MNY": "3",
+    "talent[]": null,
+    "_row": 68
+  },
+  {
+    "$id": "67",
+    "name": "爱迪生",
+    "property:CHR": "3",
+    "property:INT": "7",
+    "property:STR": "5",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 69
+  },
+  {
+    "$id": "68",
+    "name": "斯大林",
+    "property:CHR": "4",
+    "property:INT": "6",
+    "property:STR": "6",
+    "property:MNY": "4",
+    "talent[]": "1110",
+    "_row": 70
+  },
+  {
+    "$id": "69",
+    "name": "希特勒",
+    "property:CHR": "3",
+    "property:INT": "6",
+    "property:STR": "6",
+    "property:MNY": "3",
+    "talent[]": "1126",
+    "_row": 71
+  },
+  {
+    "$id": "70",
+    "name": "柏拉图",
+    "property:CHR": "1",
+    "property:INT": "8",
+    "property:STR": "7",
+    "property:MNY": "8",
+    "talent[]": null,
+    "_row": 72
+  },
+  {
+    "$id": "71",
+    "name": "亚里士多德",
+    "property:CHR": "2",
+    "property:INT": "7",
+    "property:STR": "5",
+    "property:MNY": "6",
+    "talent[]": null,
+    "_row": 73
+  },
+  {
+    "$id": "72",
+    "name": "康德",
+    "property:CHR": "2",
+    "property:INT": "8",
+    "property:STR": "3",
+    "property:MNY": "5",
+    "talent[]": "2023",
+    "_row": 74
+  },
+  {
+    "$id": "73",
+    "name": "尼采",
+    "property:CHR": "4",
+    "property:INT": "7",
+    "property:STR": "4",
+    "property:MNY": "5",
+    "talent[]": "1110",
+    "_row": 75
+  },
+  {
+    "$id": "74",
+    "name": "卡文迪许",
+    "property:CHR": "4",
+    "property:INT": "7",
+    "property:STR": "5",
+    "property:MNY": "8",
+    "talent[]": null,
+    "_row": 76
+  },
+  {
+    "$id": "75",
+    "name": "拿破仑",
+    "property:CHR": "5",
+    "property:INT": "6",
+    "property:STR": "4",
+    "property:MNY": "5",
+    "talent[]": "1045",
+    "_row": 77
+  },
+  {
+    "$id": "76",
+    "name": "麦哲伦",
+    "property:CHR": "4",
+    "property:INT": "5",
+    "property:STR": "6",
+    "property:MNY": "6",
+    "talent[]": "1058",
+    "_row": 78
+  },
+  {
+    "$id": "77",
+    "name": "诺贝尔",
+    "property:CHR": "5",
+    "property:INT": "6",
+    "property:STR": "3",
+    "property:MNY": "6",
+    "talent[]": null,
+    "_row": 79
+  },
+  {
+    "$id": "78",
+    "name": "霍金",
+    "property:CHR": "0",
+    "property:INT": "0",
+    "property:STR": "0",
+    "property:MNY": "0",
+    "talent[]": "1133",
+    "_row": 80
+  },
+  {
+    "$id": "79",
+    "name": "玛丽居里",
+    "property:CHR": "5",
+    "property:INT": "6",
+    "property:STR": "4",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 81
+  },
+  {
+    "$id": "80",
+    "name": "波伏娃",
+    "property:CHR": "4",
+    "property:INT": "6",
+    "property:STR": "4",
+    "property:MNY": "6",
+    "talent[]": "1053",
+    "_row": 82
+  },
+  {
+    "$id": "81",
+    "name": "马克思",
+    "property:CHR": "5",
+    "property:INT": "5",
+    "property:STR": "5",
+    "property:MNY": "5",
+    "talent[]": "1037",
+    "_row": 83
+  },
+  {
+    "$id": "82",
+    "name": "福柯",
+    "property:CHR": "5",
+    "property:INT": "6",
+    "property:STR": "5",
+    "property:MNY": "4",
+    "talent[]": null,
+    "_row": 84
+  },
+  {
+    "$id": "83",
+    "name": "凯撒",
+    "property:CHR": "2",
+    "property:INT": "6",
+    "property:STR": "8",
+    "property:MNY": "8",
+    "talent[]": null,
+    "_row": 85
+  },
+  {
+    "$id": "84",
+    "name": "贝多芬",
+    "property:CHR": "5",
+    "property:INT": "5",
+    "property:STR": "5",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 86
+  },
+  {
+    "$id": "85",
+    "name": "毕加索",
+    "property:CHR": "5",
+    "property:INT": "5",
+    "property:STR": "5",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 87
+  },
+  {
+    "$id": "86",
+    "name": "达芬奇",
+    "property:CHR": "4",
+    "property:INT": "6",
+    "property:STR": "4",
+    "property:MNY": "6",
+    "talent[]": "1101",
+    "_row": 88
+  },
+  {
+    "$id": "87",
+    "name": "阿育王",
+    "property:CHR": "3",
+    "property:INT": "6",
+    "property:STR": "9",
+    "property:MNY": "10",
+    "talent[]": "1073",
+    "_row": 89
+  },
+  {
+    "$id": "88",
+    "name": "门捷列夫",
+    "property:CHR": "2",
+    "property:INT": "6",
+    "property:STR": "6",
+    "property:MNY": "6",
+    "talent[]": null,
+    "_row": 90
+  },
+  {
+    "$id": "89",
+    "name": "南丁格尔",
+    "property:CHR": "4",
+    "property:INT": "5",
+    "property:STR": "4",
+    "property:MNY": "6",
+    "talent[]": "1030",
+    "_row": 91
+  },
+  {
+    "$id": "90",
+    "name": "甘地",
+    "property:CHR": "2",
+    "property:INT": "6",
+    "property:STR": "5",
+    "property:MNY": "7",
+    "talent[]": "1106",
+    "_row": 92
+  },
+  {
+    "$id": "91",
+    "name": "莎士比亚",
+    "property:CHR": "1",
+    "property:INT": "6",
+    "property:STR": "6",
+    "property:MNY": "7",
+    "talent[]": null,
+    "_row": 93
+  },
+  {
+    "$id": "92",
+    "name": "艾斯利",
+    "property:CHR": "6",
+    "property:INT": "5",
+    "property:STR": "4",
+    "property:MNY": "5",
+    "talent[]": null,
+    "_row": 94
+  },
+  {
+    "$id": "93",
+    "name": "织田信长",
+    "property:CHR": "1",
+    "property:INT": "6",
+    "property:STR": "7",
+    "property:MNY": "8",
+    "talent[]": "1120",
+    "_row": 95
+  },
+  {
+    "$id": "94",
+    "name": "马克吐温",
+    "property:CHR": "6",
+    "property:INT": "6",
+    "property:STR": "6",
+    "property:MNY": "2",
+    "talent[]": null,
+    "_row": 96
+  },
+  {
+    "$id": "95",
+    "name": "迪士尼",
+    "property:CHR": "6",
+    "property:INT": "5",
+    "property:STR": "6",
+    "property:MNY": "3",
+    "talent[]": null,
+    "_row": 97
+  },
+  {
+    "$id": "96",
+    "name": "卡尔达诺",
+    "property:CHR": "4",
+    "property:INT": "7",
+    "property:STR": "4",
+    "property:MNY": "5",
+    "talent[]": "1034",
+    "_row": 98
+  },
+  {
+    "$id": "97",
+    "name": "伽罗瓦",
+    "property:CHR": "6",
+    "property:INT": "7",
+    "property:STR": "5",
+    "property:MNY": "6",
+    "talent[]": null,
+    "_row": 99
+  },
+  {
+    "$id": "98",
+    "name": "拉马努金",
+    "property:CHR": "4",
+    "property:INT": "9",
+    "property:STR": "5",
+    "property:MNY": "2",
+    "talent[]": null,
+    "_row": 100
+  },
+  {
+    "$id": "99",
+    "name": "戴安娜",
+    "property:CHR": "5",
+    "property:INT": "5",
+    "property:STR": "5",
+    "property:MNY": "9",
+    "talent[]": "1043",
+    "_row": 101
+  },
+  {
+    "$id": "100",
+    "name": "路易十六",
+    "property:CHR": "6",
+    "property:INT": "4",
+    "property:STR": "6",
+    "property:MNY": "10",
+    "talent[]": null,
+    "_row": 102
+  }
+]

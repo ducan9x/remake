@@ -70,7 +70,7 @@ describe('Talent', () => {
         })
     })
 
-    test('replacement talent [阴间福袋]', () => {
+    test('replacement talent [Túi phúc âm phủ]', () => {
         const talent = 1145
         const result = replacement([talent])
         expect(result.talents.size).toBeGreaterThan(1)
@@ -80,7 +80,7 @@ describe('Talent', () => {
         expect(source.map(t => t[0])).toContain(replaced)
     })
 
-    test('replacement grade [橙色转盘]', () => {
+    test('replacement grade [Vòng quay cam]', () => {
         const talent = 1144
         const result = replacement([talent])
         expect(result.talents.size).toBeGreaterThan(1)

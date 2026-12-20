@@ -1,17 +1,17 @@
-# 人生重开模拟器
+# Nhân sinh trùng khai mô phỏng khí
 
 <a href="https://discord.gg/U3qrf49NMQ"><img src="https://img.shields.io/discord/883382868427014255?color=%23FEE75C&label=Discord&logo=discord&logoColor=white&style=for-the-badge" /></a>
 
-[English](./README.md) | 简体中文
+[Tiếng Việt](./README.md) | Bản dịch tiếng Việt
 
-## 开发环境
+## Môi trường phát triển
 
-包管理: `pnpm`
-运行时: `bun`
+Quản lý gói: `pnpm`
+Runtime: `bun`
 
-## 使用
+## Cách dùng
 
-### 开发
+### Phát triển
 
 ```bash
 pnpm build:data

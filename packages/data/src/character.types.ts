@@ -1,24 +1,24 @@
-/** 人物属性 */
+/** Thuộc tính nhân vật */
 export type CharacterProperty = {
-    /** 颜值 */
+    /** Nhan sắc */
     readonly CHR: number
-    /** 智力 */
+    /** Trí tuệ */
     readonly INT: number
-    /** 体质 */
+    /** Thể chất */
     readonly STR: number
-    /** 家境 */
+    /** Gia thế */
     readonly MNY: number
 }
 
-/** 人物 */
+/** Nhân vật */
 export type Character = {
-    /** 序号 */
+    /** Số thứ tự */
     readonly id: number
-    /** 人名 */
+    /** Tên người */
     readonly name: string
-    /** 属性 */
+    /** Thuộc tính */
     readonly property: CharacterProperty
-    /** 天赋 */
+    /** Thiên phú */
     readonly talent: number[]
 }
 // @vt-types-end

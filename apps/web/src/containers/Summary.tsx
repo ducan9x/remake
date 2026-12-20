@@ -57,7 +57,7 @@ export default function Summary() {
     const [locked, picker, end] = useEnd()
     const handlePicker = (id: number) => {
         if (isClassic) picker(id)
-        else toastMsg('名人天赋不可锁定', 'summary-toast')
+        else toastMsg('Thiên phú danh nhân không thể khóa', 'summary-toast')
     }
     const handleEnd = () => {
         const achievements = end()
@@ -69,13 +69,13 @@ export default function Summary() {
             <div className="section">
                 <div className="title">
                     {isClassic
-                        ? '你可以锁定一个天赋，下辈子还能抽到'
-                        : '名人天赋不可锁定'}
+                        ? 'Bạn có thể khóa một thiên phú, kiếp sau vẫn rút được'
+                        : 'Thiên phú danh nhân không thể khóa'}
                 </div>
                 <TalentList picked={locked} picker={handlePicker} />
             </div>
             <button className="primary" onClick={handleEnd}>
-                再次重开
+                Chơi lại
             </button>
         </div>
     )

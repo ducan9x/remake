@@ -16,13 +16,13 @@
         "liferestart",
         "life-restart",
         "life-restart-simulator",
-        "人生重开模拟器",
-        "人生重开",
-        "摸鱼",
-        "游戏",
-        "终端游戏",
-        "控制台游戏",
-        "命令行游戏"
+        "Nhân sinh trùng khai mô phỏng khí",
+        "làm lại cuộc đời",
+        "giải trí",
+        "trò chơi",
+        "game terminal",
+        "game console",
+        "game dòng lệnh"
     ],
     "bin": {
         "remake": "dist/index.js"

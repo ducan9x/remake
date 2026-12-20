@@ -7,16 +7,16 @@ export function Mode() {
     return (
         <div className="screen mode">
             <button onClick={() => choose(Mode.Classic)}>
-                <div className="name">经典模式</div>
+                <div className="name">Chế độ cổ điển</div>
                 <div className="description">
-                    <span>{PullCount} 连抽天赋</span>
-                    <span>自由分配属性</span>
+                    <span>Rút {PullCount} thiên phú</span>
+                    <span>Tự do phân bổ thuộc tính</span>
                 </div>
             </button>
             <button onClick={() => choose(Mode.Celebrity)}>
-                <div className="name">名人模式</div>
+                <div className="name">Chế độ danh nhân</div>
                 <div className="description">
-                    <span>前世古代名人，重开到了现代</span>
+                    <span>Tiền kiếp là danh nhân cổ đại, tái sinh về hiện đại</span>
                 </div>
             </button>
         </div>

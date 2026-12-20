@@ -30,9 +30,9 @@ export function Container() {
 }
 
 /* prettier-ignore */
-const Loading = () => <div className="screen loading"><h2>载入中...</h2></div>
+const Loading = () => <div className="screen loading"><h2>Đang tải...</h2></div>
 const Saving = ({ active }: { active: boolean }) => (
-    <div className={`saving ${active ? 'active' : ''}`}>保存中...</div>
+    <div className={`saving ${active ? 'active' : ''}`}>Đang lưu...</div>
 )
 
 /* prettier-ignore */

@@ -23,7 +23,7 @@ function Judges() {
                         flexDirection="column"
                         selected
                         selectedColor={color}
-                        width={8}
+                        width={12}
                         alignItems="center"
                     >
                         <Text reverse>{properties[key]}</Text>
@@ -87,7 +87,7 @@ export default function Summary() {
     const [locked, picker, end] = useEnd()
     const handlePicker = (id: number) => {
         if (isClassic) picker(id)
-        // else toastMsg('名人天赋不可锁定', 'summary-toast')
+        // else toastMsg('Thiên phú danh nhân không thể khóa', 'summary-toast')
     }
     const handleEnd = () => {
         const achievements = end()
@@ -106,14 +106,14 @@ export default function Summary() {
                 <Box justifyContent="center">
                     <Text>
                         {isClassic
-                            ? '[␣]Space 你可以锁定一个天赋，下辈子还能抽到'
-                            : '名人天赋不可锁定'}
+                            ? '[␣]Space Bạn có thể khóa một thiên phú, kiếp sau vẫn rút được'
+                            : 'Thiên phú danh nhân không thể khóa'}
                     </Text>
                 </Box>
                 <TalentList picked={locked} picker={handlePicker} />
             </Box>
             <Box alignItems="center" flexDirection="column" selected>
-                <Text reverse>[↵]Enter 再次重开</Text>
+                <Text reverse>[↵]Enter Chơi lại</Text>
             </Box>
         </Box>
     )

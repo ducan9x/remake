@@ -121,7 +121,7 @@ input[type="number"] {
     &::-webkit-outer-spin-button,
     &::-webkit-inner-spin-button {
         -webkit-appearance: none;
-        margin: 0; /* 移除某些浏览器下的默认留白 */
+        margin: 0; /* Bỏ khoảng trắng mặc định trên một số trình duyệt */
     }
 }
 

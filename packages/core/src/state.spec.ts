@@ -9,7 +9,7 @@ import { enableMapSet } from 'immer'
 enableMapSet()
 
 /**
- * 核心递归辅助函数：从多维语法树节点中提取所有属性名
+ * Hàm hỗ trợ đệ quy: lấy mọi tên thuộc tính từ nút cây cú pháp nhiều chiều
  */
 function extractKeysFromNode(
     node: ConditionNode,
@@ -22,7 +22,7 @@ function extractKeysFromNode(
     } else {
         if (node === '&' || node === '|') return
 
-        // 匹配操作符（><!?=）前面的属性名部分
+        // Khớp phần tên thuộc tính đứng trước toán tử (><!?=)
         const match = node.match(/^([^><!?=]+)/)
         if (match && match) {
             properties.add(match[1]!.trim() as keyof FlatState)
@@ -31,7 +31,7 @@ function extractKeysFromNode(
 }
 
 /**
- * 从条件字符串中提取所有使用到的属性键名
+ * Lấy mọi khóa thuộc tính được dùng trong chuỗi điều kiện
  */
 function getPropertiesFromCondition(condition: string): Set<keyof FlatState> {
     const parsedConditions = parse(condition)
@@ -56,7 +56,7 @@ describe('State', () => {
                 item.branch.forEach((branchObj, index) => {
                     if (branchObj && branchObj.condition) {
                         conditionsToTrack.push({
-                            label: `branch[${index}].condition (目标事件ID: ${branchObj.event})`,
+                            label: `branch[${index}].condition (ID sự kiện đích: ${branchObj.event})`,
                             text: branchObj.condition,
                         })
                     }
@@ -68,7 +68,7 @@ describe('State', () => {
                 for (const key of usedProperties) {
                     if (!SupportedFlatStateKeys.has(key)) {
                         unmappedKeys.add(
-                            `[事件 ID: ${item.id}] 的 "${label}" 字段使用了未定义的键名: "${key}" (完整条件: "${text}")`,
+                            `[Sự kiện ID: ${item.id}] trường "${label}" dùng khóa chưa định nghĩa: "${key}" (điều kiện đầy đủ: "${text}")`,
                         )
                     }
                 }
@@ -76,7 +76,7 @@ describe('State', () => {
         }
 
         if (unmappedKeys.size > 0) {
-            console.error('\n❌ 发现事件配置表存在未定义的 Property 键名：')
+            console.error('\n❌ Bảng sự kiện có khóa Property chưa định nghĩa:')
             unmappedKeys.forEach(msg => console.error(msg))
         }
 
@@ -95,14 +95,14 @@ describe('State', () => {
             for (const key of usedProperties) {
                 if (!SupportedFlatStateKeys.has(key)) {
                     unmappedKeys.add(
-                        `[天赋 ID: ${item.id}] 使用了未定义的键名: "${key}" (完整条件: "${conditionStr}")`,
+                        `[Thiên phú ID: ${item.id}] dùng khóa chưa định nghĩa: "${key}" (điều kiện đầy đủ: "${conditionStr}")`,
                     )
                 }
             }
         }
 
         if (unmappedKeys.size > 0) {
-            console.error('\n❌ 发现天赋配置表存在未定义的 Property 键名：')
+            console.error('\n❌ Bảng thiên phú có khóa Property chưa định nghĩa:')
             unmappedKeys.forEach(msg => console.error(msg))
         }
 
@@ -121,14 +121,14 @@ describe('State', () => {
             for (const key of usedProperties) {
                 if (!SupportedFlatStateKeys.has(key)) {
                     unmappedKeys.add(
-                        `[成就 ID: ${item.id}] 使用了未定义的键名: "${key}" (完整条件: "${conditionStr}")`,
+                        `[Thành tựu ID: ${item.id}] dùng khóa chưa định nghĩa: "${key}" (điều kiện đầy đủ: "${conditionStr}")`,
                     )
                 }
             }
         }
 
         if (unmappedKeys.size > 0) {
-            console.error('\n❌ 发现成就配置表存在未定义的 Property 键名：')
+            console.error('\n❌ Bảng thành tựu có khóa Property chưa định nghĩa:')
             unmappedKeys.forEach(msg => console.error(msg))
         }
 

@@ -1,11 +1,11 @@
-/** 权重事件 */
+/** Sự kiện có trọng số */
 export type EventWithWeight = [number, number]
 
-/** 年龄 */
+/** Tuổi */
 export type Age = {
-    /** 年龄 */
+    /** Tuổi */
     readonly age: number
-    /** 事件池 */
+    /** Bể sự kiện */
     readonly event: EventWithWeight[][]
 }
 // @vt-types-end

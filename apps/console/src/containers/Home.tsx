@@ -63,10 +63,10 @@ function Banner() {
                 height={1}
             >
                 <Text bold color={colorGradient(0, width, sc, ec)} wrap="hard">
-                    人生重开模拟器・
+                    Nhân sinh trùng khai mô phỏng khí・
                 </Text>
                 <Text color={colorGradient(0, width, sc, ec)} wrap="hard">
-                    这垃圾人生一秒也不想待了
+                    Cuộc đời rác rưởi này một giây cũng không muốn ở
                 </Text>
             </Box>
         </Box>
@@ -91,7 +91,7 @@ function Menu() {
                     [R]emake
                 </Text>
                 <Text bold color={colors.primary} reverse={selected === 0}>
-                    立即重开
+                    Chơi lại ngay
                 </Text>
             </Box>
             {features && (
@@ -108,7 +108,7 @@ function Menu() {
                         color={colors.secondary}
                         reverse={selected === 1}
                     >
-                        成就
+                        Thành tựu
                     </Text>
                 </Box>
             )}
@@ -126,7 +126,7 @@ function Menu() {
                         color={colors.secondary}
                         reverse={selected === 2}
                     >
-                        感谢
+                        Cảm ơn
                     </Text>
                 </Box>
             )}

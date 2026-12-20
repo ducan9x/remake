@@ -1,4 +1,4 @@
-/** 成就稀有度 */
+/** Độ hiếm thành tựu */
 export enum AchievementGrade {
     White = 0,
     Blue = 1,
@@ -6,29 +6,29 @@ export enum AchievementGrade {
     Orange = 3,
 }
 
-/** 成就触发时机 */
+/** Thời điểm kích hoạt thành tựu */
 export enum AchievementOpportunity {
-    Start = 'START', // 分配完成点数，点击开始新人生后
-    Trajectory = 'TRAJECTORY', // 每一年的人生经历中
-    Summary = 'SUMMARY', // 人生结束，点击人生总结后
-    End = 'END', // 游戏完成，点击重开 重开次数在这之后才会+1
+    Start = 'START', // Sau khi phân điểm xong và bấm bắt đầu cuộc đời mới
+    Trajectory = 'TRAJECTORY', // Trong từng năm trải nghiệm cuộc đời
+    Summary = 'SUMMARY', // Khi cuộc đời kết thúc, sau khi bấm tổng kết
+    End = 'END', // Khi hoàn thành game, bấm chơi lại; số lần chơi lại tăng sau đó
 }
 
-/** 成就 */
+/** Thành tựu */
 export type Achievement = {
-    /** 序号 */
+    /** Số thứ tự */
     readonly id: number
-    /** 成就名 */
+    /** Tên thành tựu */
     readonly name: string
-    /** 成就文案 */
+    /** Mô tả thành tựu */
     readonly description: string
-    /** 稀有度 */
+    /** Độ hiếm */
     readonly grade: AchievementGrade
-    /** 触发条件 */
+    /** Điều kiện kích hoạt */
     readonly condition: string
-    /** 是否隐藏成就 */
+    /** Có ẩn thành tựu không */
     readonly hide: boolean
-    /** 触发时机 */
+    /** Thời điểm kích hoạt */
     readonly opportunity: AchievementOpportunity
 }
 // @vt-types-end

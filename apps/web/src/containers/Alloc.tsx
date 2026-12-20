@@ -40,7 +40,7 @@ function PointsDetail({ base, source, fixed }: PointsDetailProps) {
     return (
         <ul className="points-detail">
             <li>
-                <span>{fixed ? '固定' : '基础'}</span>
+                <span>{fixed ? 'Cố định' : 'Cơ bản'}</span>
                 <span className="font-mono">{base}</span>
             </li>
             {source.map(({ talent, points }) => (
@@ -66,7 +66,7 @@ export function Alloc() {
     const start = useStart()
     const [showDetail, setShowDetail] = useState(false)
     const handleNext = () => {
-        if (left != 0) return toastMsg('还有剩余点数未分配', 'alloc-toast')
+        if (left != 0) return toastMsg('Vẫn còn điểm chưa phân bổ', 'alloc-toast')
         const achievements = start()
         toastAchvs(achievements)
     }
@@ -81,7 +81,7 @@ export function Alloc() {
             </ul>
             <ul className={`alloc ${isClassic ? 'classic' : 'modify'}`}>
                 <li className={`left left-${left}`}>
-                    <span className="name">剩余点数</span>
+                    <span className="name">Điểm còn lại</span>
                     <button
                         className="font-mono"
                         onClick={() => setShowDetail(!showDetail)}
@@ -119,13 +119,13 @@ export function Alloc() {
             </ul>
             <div className="controls">
                 <button className="secondary" onClick={() => random()}>
-                    随机分配
+                    Phân bổ ngẫu nhiên
                 </button>
                 <button
                     className={left ? 'error' : 'primary'}
                     onClick={handleNext}
                 >
-                    开始新人生
+                    Bắt đầu cuộc đời mới
                 </button>
             </div>
         </div>

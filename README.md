@@ -2,14 +2,14 @@
 
 <a href="https://discord.gg/U3qrf49NMQ"><img src="https://img.shields.io/discord/883382868427014255?color=%23FEE75C&label=Discord&logo=discord&logoColor=white&style=for-the-badge" /></a>
 
-English | [简体中文](./README-zh_CN.md)
+Tiếng Việt | [Bản Trung đã dịch](./README-zh_CN.md)
 
-## Environment
+## Môi trường
 
-Package Manager: `pnpm`
+Trình quản lý gói: `pnpm`
 Runtime: `bun`
 
-## Usage
+## Cách dùng
 
 ### Dev
 

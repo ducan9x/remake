@@ -71,18 +71,18 @@ function Unique({ selected }: UniqueProps) {
                 <Text>[1]</Text>
             </Box>
             <Box alignSelf="center">
-                <Text bold>独一无二的我</Text>
+                <Text bold>Tôi độc nhất vô nhị</Text>
             </Box>
             {selected && unique && <Details detail={unique} />}
             {selected && !unique && (
                 <Box flexDirection="column" gap={1}>
                     <Box flexDirection="column" alignItems="center">
-                        <Text>6000万玩家中独一无二的角色卡</Text>
-                        <Text>所有属性 所有天赋 随机生成</Text>
-                        <Text>每人只能生成一次</Text>
+                        <Text>Thẻ nhân vật độc nhất trong 60 triệu người chơi</Text>
+                        <Text>Mọi thuộc tính và thiên phú đều ngẫu nhiên</Text>
+                        <Text>Mỗi người chỉ được tạo một lần</Text>
                     </Box>
                     <Box selected justifyContent="center">
-                        <Text reverse>[␣]Space 生成唯一角色</Text>
+                        <Text reverse>[␣]Space Tạo nhân vật độc nhất</Text>
                     </Box>
                 </Box>
             )}
@@ -134,8 +134,8 @@ export function Chara() {
     )
     const handleSubmit = () => {
         if (ready) return submit(picked)
-        // if (!picked) toastMsg('请先选择角色', 'chara-toast-pick')
-        // else toastMsg('请先生成唯一角色', 'chara-toast-unique')
+        // if (!picked) toastMsg('Hãy chọn nhân vật trước', 'chara-toast-pick')
+        // else toastMsg('Hãy tạo nhân vật độc nhất trước', 'chara-toast-unique')
     }
     const ready = picked && (picked.type === 'unique' ? !!u : true)
     useInput(
@@ -175,7 +175,7 @@ export function Chara() {
                     selectedColor={colors.secondary}
                 >
                     <Text reverse>[R]andom</Text>
-                    <Text reverse>都不是</Text>
+                    <Text reverse>Không phải ai cả</Text>
                 </Box>
                 <Box
                     justifyContent="space-between"
@@ -184,7 +184,7 @@ export function Chara() {
                     selectedColor={ready ? colors.success : colors.error}
                 >
                     <Text reverse>[↵]Enter</Text>
-                    <Text reverse>开始新人生</Text>
+                    <Text reverse>Bắt đầu cuộc đời mới</Text>
                 </Box>
             </Box>
         </Box>

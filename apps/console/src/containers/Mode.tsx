@@ -31,12 +31,12 @@ export function Mode() {
                     </Text>
                     <Text bold reverse={csm}>
                         {' '}
-                        经典模式
+                        Chế độ cổ điển
                     </Text>
                 </Box>
                 <Box flexDirection="column" alignSelf="center">
-                    <Text reverse={csm}> {PullCount}连抽天赋</Text>
-                    <Text reverse={csm}>自由分配属性</Text>
+                    <Text reverse={csm}> Rút {PullCount} thiên phú</Text>
+                    <Text reverse={csm}>Tự do phân bổ thuộc tính</Text>
                 </Box>
             </Box>
             <Box
@@ -51,12 +51,12 @@ export function Mode() {
                     </Text>
                     <Text bold reverse={!csm}>
                         {'  '}
-                        名人模式
+                        Chế độ danh nhân
                     </Text>
                 </Box>
                 <Box flexDirection="column" alignSelf="center">
-                    <Text reverse={!csm}>前世古代名人</Text>
-                    <Text reverse={!csm}>重开到了现代</Text>
+                    <Text reverse={!csm}>Tiền kiếp danh nhân cổ đại</Text>
+                    <Text reverse={!csm}>Tái sinh về hiện đại</Text>
                 </Box>
             </Box>
         </Box>

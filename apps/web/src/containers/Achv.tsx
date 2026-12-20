@@ -23,7 +23,7 @@ export function AchievementItem({ id, colled }: AchievementProps) {
 
 export function Achv() {
     const goHome = useGoHome()
-    const showRank = () => toastMsg('别卷了，没有排行榜', 'achv-rank')
+    const showRank = () => toastMsg('Đừng đua nữa, không có bảng xếp hạng', 'achv-rank')
     const [stats, sorted] = useAchv()
     const jtimes = judge('times', stats.times)
     const gtimes = judgeGrade('times', jtimes)
@@ -37,21 +37,21 @@ export function Achv() {
         <div className="screen achv">
             <div className="controls">
                 <button className="secondary" onClick={showRank}>
-                    排行榜
+                    Bảng xếp hạng
                 </button>
                 <button className="primary" onClick={goHome}>
-                    返回
+                    Quay lại
                 </button>
             </div>
             <div className="section stats">
-                <div className="title">统计</div>
+                <div className="title">Thống kê</div>
                 <div className="details">
                     <div className={`grade-${gtimes}`}>
-                        <span className="title">已重开{stats.times}次</span>
+                        <span className="title">Đã chơi lại {stats.times} lần</span>
                         <span className="value">{rates.times[jtimes]}</span>
                     </div>
                     <div className={`grade-${gachv}`}>
-                        <span className="title">已收集成就{stats.achv}个</span>
+                        <span className="title">Đã sưu tầm {stats.achv} thành tựu</span>
                         <span className="value">
                             {rates.achievement[jachv]}
                         </span>
@@ -60,20 +60,20 @@ export function Achv() {
                         className={`prg grade-${gevent}`}
                         style={{ '--progress': revent } as React.CSSProperties}
                     >
-                        <span className="title">事件收集率</span>
+                        <span className="title">Tỷ lệ sưu tầm sự kiện</span>
                         <span className="value">{revent}</span>
                     </div>
                     <div
                         className={`prg grade-${gtalent}`}
                         style={{ '--progress': rtalent } as React.CSSProperties}
                     >
-                        <span className="title">天赋收集率</span>
+                        <span className="title">Tỷ lệ sưu tầm thiên phú</span>
                         <span className="value">{rtalent}</span>
                     </div>
                 </div>
             </div>
             <div className="section achievement-list hide-scrollbar">
-                <div className="title">成就</div>
+                <div className="title">Thành tựu</div>
                 <ul className="details hide-scrollbar">
                     {sorted.map(({ id, colled }) => (
                         <AchievementItem key={id} id={id} colled={colled} />

@@ -27,9 +27,9 @@ describe('Achievement', () => {
             createState(allocation, []),
             p,
         )
-        expect(result.state.achievements).toContain(101) // 既视感
-        expect(result.state.achievements).toContain(102) // 孟婆愁
-        expect(result.state.achievements).toContain(103) // 所有人都是我
+        expect(result.state.achievements).toContain(101) // Cảm giác đã từng thấy
+        expect(result.state.achievements).toContain(102) // Nỗi sầu Mạnh Bà
+        expect(result.state.achievements).toContain(103) // Ai cũng là tôi
         expect(result.state.achievements).toContain(104) // Rewrite
         expect(result.triggers).toContain(101)
         expect(result.triggers).toContain(102)

@@ -1,60 +1,60 @@
-/** 事件稀有度 */
+/** Độ hiếm sự kiện */
 export type EventGrade = 0 | 1 | 2 | 3
 
-/** 事件效果 */
+/** Hiệu ứng sự kiện */
 export type EventEffect = {
-    /** 颜值变化 */
+    /** Thay đổi nhan sắc */
     readonly CHR?: number
-    /** 智力变化 */
+    /** Thay đổi trí tuệ */
     readonly INT?: number
-    /** 体质变化 */
+    /** Thay đổi thể chất */
     readonly STR?: number
-    /** 家境变化 */
+    /** Thay đổi gia thế */
     readonly MNY?: number
-    /** 快乐变化 */
+    /** Thay đổi vui vẻ */
     readonly SPR?: number
-    /** 寿命变化 */
+    /** Thay đổi thọ mệnh */
     readonly LIF?: number
-    /** 年龄变化 */
+    /** Thay đổi tuổi */
     readonly AGE?: number
 }
 
-/** 分支路线 */
+/** Nhánh sự kiện */
 export type EventBranch = {
-    /** 分支条件 */
+    /** Điều kiện nhánh */
     condition: string
-    /** 分支事件ID */
+    /** ID sự kiện nhánh */
     event: number
 }
 
-/** 事件 */
+/** Sự kiện */
 export type Event = {
     /** ID */
     readonly id: number
-    /** 事件内容 */
+    /** Nội dung sự kiện */
     readonly event: string
-    /** 事件稀有度 */
+    /** Độ hiếm sự kiện */
     readonly grade: EventGrade
-    /** 追加事件内容 */
+    /** Nội dung sự kiện bổ sung */
     readonly postEvent?: string
-    /** 事件效果 */
+    /** Hiệu ứng sự kiện */
     readonly effect?: EventEffect
-    /** 非随机事件 */
+    /** Sự kiện không ngẫu nhiên */
     readonly NoRandom?: boolean
-    /** 有某事件时才能被随机到 */
+    /** Chỉ random được khi đã có sự kiện nào đó */
     readonly include?: string
-    /** 有某事件时一定随机不到 */
+    /** Không random được khi đã có sự kiện nào đó */
     readonly exclude?: string
-    /** 分支路线 */
+    /** Nhánh sự kiện */
     readonly branch?: EventBranch[]
-    /** 是否需要格式化 */
+    /** Có cần định dạng không */
     readonly format?: boolean
 }
 // @vt-types-end
 
 export const transformers = {
     id: Number,
-    // 默认稀有度为0
+    // Độ hiếm mặc định là 0
     grade: (val: any) => Number(val) || 0,
     effect: (val: any) => {
         if (!val) return

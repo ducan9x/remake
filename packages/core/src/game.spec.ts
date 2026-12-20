@@ -21,7 +21,7 @@ describe('Achievement', () => {
     }
 
     test('talentsPicked', () => {
-        // 挑战者、阴间福袋、轮盘赌
+        // Người thách đấu, túi phúc âm phủ, roulette
         const result = pick([1122, 1145, 1146])
         expect(result.talents.chains.size).toBeGreaterThan(1)
         expect(result.additionalPoints.source).toContainEqual({
@@ -32,11 +32,11 @@ describe('Achievement', () => {
 
     test('start', () => {
         const result = start(profile, allocation, [1001, 1111, 1130])
-        expect(result.state.achievements).toContain(228) // 只通一窍
+        expect(result.state.achievements).toContain(228) // Chỉ thông một khiếu
     })
 
     test('next', () => {
-        // 白色胶囊
+        // Viên nang trắng
         const state = produce(
             createState(allocation, [1001, 1002, 1103]),
             draft => {
@@ -44,8 +44,8 @@ describe('Achievement', () => {
             },
         )
         const result = next(state, profile)
-        expect(result.state.props.current.age).toBe(10) // 十岁
-        expect(result.state.events).toContain(10588) // 无事发生
+        expect(result.state.props.current.age).toBe(10) // Mười tuổi
+        expect(result.state.events).toContain(10588) // Không có chuyện gì
     })
 
     test('summary', () => {
@@ -64,11 +64,11 @@ describe('Achievement', () => {
         )
         const result = summary(state, profile)
         const s = stateSummary(state)
-        expect(s).toBeGreaterThan(10000) // 总评大于10000
-        expect(result.state.achievements).toContain(245) // 传奇人物
-        expect(result.state.achievements).toContain(246) // 不可思议
-        expect(result.state.achievements).toContain(247) // 大能者
-        expect(result.state.achievements).toContain(248) // 无上存在
+        expect(s).toBeGreaterThan(10000) // Tổng kết lớn hơn 10000
+        expect(result.state.achievements).toContain(245) // Nhân vật huyền thoại
+        expect(result.state.achievements).toContain(246) // Không thể tin nổi
+        expect(result.state.achievements).toContain(247) // Đại năng giả
+        expect(result.state.achievements).toContain(248) // Đấng vô thượng
     })
 
     test('end', () => {
@@ -87,9 +87,9 @@ describe('Achievement', () => {
             },
         )
         const result = end(state, p)
-        expect(result.profile.achievements).toContain(101) // 既视感
-        expect(result.profile.achievements).toContain(102) // 孟婆愁
-        expect(result.profile.achievements).toContain(103) // 所有人都是我
+        expect(result.profile.achievements).toContain(101) // Cảm giác đã từng thấy
+        expect(result.profile.achievements).toContain(102) // Nỗi sầu Mạnh Bà
+        expect(result.profile.achievements).toContain(103) // Ai cũng là tôi
         expect(result.profile.achievements).toContain(104) // Rewrite
         expect(result.achievements).toContain(101)
         expect(result.achievements).toContain(102)

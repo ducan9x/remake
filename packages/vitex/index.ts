@@ -44,7 +44,7 @@ export function keys<T extends object, K extends keyof T = never>(
     const filterSet = new Set<keyof T>(filter)
     return allKeys.filter(key => !filterSet.has(key)) as Exclude<keyof T, K>[]
 }
-// 定义获取字段值的方法签名
+// Chữ ký hàm lấy giá trị trường
 export type GetValueFn = (
     fieldName: string,
 ) => string | number | boolean | null | undefined

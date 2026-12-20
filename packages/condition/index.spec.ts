@@ -1,20 +1,20 @@
 import { expect, test, describe } from 'bun:test'
 import { check } from '.'
 
-// 定义属性 mock 字典的类型契约
+// Hợp đồng kiểu cho từ điển mock thuộc tính
 interface MockProperties {
     [key: string]: number | number[]
 }
 
 /**
- * 属性注入高阶函数：模拟角色属性管理类
+ * Hàm bậc cao tiêm thuộc tính: mô phỏng lớp quản lý thuộc tính nhân vật
  */
 function withProp(prop: MockProperties) {
     return (condition: string): boolean => check(prop, condition)
 }
 
 describe('condition', () => {
-    // 实例化一个带满各种脏数据（数字、数组、空数组）的强类型测试代理
+    // Tạo proxy kiểm thử strongly-typed với đủ dữ liệu bẩn (số, mảng, mảng rỗng)
     const check = withProp({
         n1: 0,
         n2: -10,

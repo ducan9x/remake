@@ -59,9 +59,10 @@
             cursor: pointer;
             > .age {
                 flex-shrink: 0;
-                width: 3rem;
+                width: 6rem;
                 height: 2rem;
                 text-align: right;
+                white-space: nowrap;
                 color: var(--color-primary);
                 font-weight: bold;
                 /* border-bottom: 0.0625rem solid var(--base-text-color); */

@@ -1,9 +1,9 @@
 ## Bugs
 
-### 复活Bug
+### Bug hồi sinh
     age 400 
-        -> 寿元终 
-        -> 天赋复活 
+        -> Hết thọ nguyên 
+        -> Thiên phú hồi sinh 
     age 401
-        -> 无可随机事件
-        -> 报错
+        -> Không còn sự kiện ngẫu nhiên
+        -> Báo lỗi

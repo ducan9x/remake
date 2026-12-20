@@ -27,7 +27,7 @@ export function Talent({
             selectedColor={grades[grade]}
             {...rest}
         >
-            <Box marginRight={2} width={20}>
+            <Box marginRight={2} width={28}>
                 {pickable && (
                     <Box
                         selected={picked || selected}

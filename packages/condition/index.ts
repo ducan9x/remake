@@ -56,13 +56,13 @@ export function check(property: PropertyContainer, condition: string): boolean {
 }
 
 /**
- * 递归计算已解析出来的多维语法树结果
+ * Tính đệ quy kết quả cây cú pháp nhiều chiều đã phân tích
  */
 function checkParsedConditions(
     property: PropertyContainer,
     conditions: ConditionNode,
 ): boolean {
-    // 如果已经剥离到了最底层的纯字符串表达式（如 'AGE>10'），直接移交核心原子判定器
+    // Nếu đã tách tới biểu thức chuỗi tầng thấp nhất (ví dụ 'AGE>10'), chuyển thẳng cho bộ xét nguyên tử
     if (!Array.isArray(conditions)) {
         return checkProp(property, conditions)
     }
@@ -77,7 +77,7 @@ function checkParsedConditions(
         const operator = conditions[i]
         const nextNode = conditions[i + 1]
 
-        // 防御性拦截，防止表达式残缺或配置错误引发崩溃
+        // Chặn phòng vệ, tránh crash khi biểu thức thiếu hoặc cấu hình sai
         if (nextNode === undefined) return false
 
         switch (operator) {
@@ -101,11 +101,11 @@ function checkProp(property: PropertyContainer, condition: string): boolean {
     const length = condition.length
     let i = condition.search(/[><!?=]/)
 
-    // 防御处理：如果没有找到任何操作符，视为非法表达式直接拒签
+    // Phòng vệ: nếu không tìm thấy toán tử nào thì coi là biểu thức không hợp lệ
     if (i === -1) return false
 
     const prop = condition.substring(0, i)
-    // 判断是否是双字符操作符（如 >=, <=, !=），若是则向前多吞一个字符位
+    // Kiểm tra toán tử hai ký tự (như >=, <=, !=); nếu đúng thì nuốt thêm một ký tự
     const isDoubleSymbol = condition[i + 1] === '='
     const symbol = condition.substring(i, (i += isDoubleSymbol ? 2 : 1))
     const d = condition.substring(i, length)
@@ -140,7 +140,7 @@ function checkProp(property: PropertyContainer, condition: string): boolean {
             }
             return (propData ?? 0) != conditionData
 
-        case '?': // 🌟 包含判定符（如 属性值 是否在 [1,2,3] 数组范围内）
+        case '?': // Toán tử chứa (ví dụ giá trị có nằm trong mảng [1,2,3] không)
             if (propData instanceof Set) {
                 if (Array.isArray(conditionData)) {
                     for (const c of conditionData) {
@@ -162,7 +162,7 @@ function checkProp(property: PropertyContainer, condition: string): boolean {
             }
             return false
 
-        case '!': // 🌟 排除判定符（如 属性值 是否不存在于 [1,2,3] 数组中）
+        case '!': // Toán tử loại trừ (ví dụ giá trị có không nằm trong mảng [1,2,3] không)
             if (propData instanceof Set) {
                 if (Array.isArray(conditionData)) {
                     for (const c of conditionData) {

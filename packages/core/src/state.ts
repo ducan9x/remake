@@ -2,7 +2,7 @@ import type { Achievement, Event, Talent } from '@remake/data'
 import { produce } from 'immer'
 import { sum, keys } from '@remake/vitex'
 
-/** 基础的属性 */
+/** Thuộc tính cơ bản */
 export interface Properties {
     age: number
     charm: number
@@ -13,9 +13,9 @@ export interface Properties {
 }
 
 export interface HLProperties {
-    current: Properties // 当前属性
-    highest: Properties // 历史最高属性
-    lowest: Properties // 历史最低属性
+    current: Properties // Thuộc tính hiện tại
+    highest: Properties // Thuộc tính cao nhất lịch sử
+    lowest: Properties // Thuộc tính thấp nhất lịch sử
 }
 
 export type Allocation = Omit<Properties, 'age'>
@@ -29,23 +29,23 @@ export function createHLProperties(allocation: Allocation) {
 }
 
 export interface GameState {
-    props: HLProperties // 本局属性
-    life: number // 本局生命值
-    talents: Set<Talent['id']> // 本局拥有的天赋
-    events: Set<Event['id']> // 本局触发过的事件
-    achievements: Set<Achievement['id']> // 本局达成的成就
-    talentTriggers: Map<Talent['id'], number> // 本局天赋触发次数
+    props: HLProperties // Thuộc tính ván này
+    life: number // Sinh lực ván này
+    talents: Set<Talent['id']> // Thiên phú đang có trong ván này
+    events: Set<Event['id']> // Sự kiện đã xảy ra trong ván này
+    achievements: Set<Achievement['id']> // Thành tựu đạt được trong ván này
+    talentTriggers: Map<Talent['id'], number> // Số lần thiên phú kích hoạt trong ván này
 }
 
-/** 持久化存储的数据 */
+/** Dữ liệu lưu bền vững */
 export interface ProfileState {
-    times: number // 游戏次数
-    locked?: Talent['id'][] // 锁定的天赋
-    talents: Set<Talent['id']> // 拥有过的天赋
-    events: Set<Event['id']> // 触发过的事件
-    achievements: Set<Achievement['id']> // 达成的成就
-    highest?: Properties // 历史最高属性
-    lowest?: Properties // 历史最低属性
+    times: number // Số lần chơi
+    locked?: Talent['id'][] // Thiên phú đã khóa
+    talents: Set<Talent['id']> // Thiên phú từng có
+    events: Set<Event['id']> // Sự kiện từng xảy ra
+    achievements: Set<Achievement['id']> // Thành tựu đã đạt
+    highest?: Properties // Thuộc tính cao nhất lịch sử
+    lowest?: Properties // Thuộc tính thấp nhất lịch sử
 }
 
 export function createState(

@@ -33,7 +33,7 @@ function Pull({ action }: PullProps) {
                 [P]ull
             </Text>
             <Text bold reverse color={colors.primary}>
-                {PullCount} 连抽!
+                Rút {PullCount} lần!
             </Text>
         </Box>
     )
@@ -57,8 +57,8 @@ function TalentPick({ pulled }: TalentPickProps) {
         { disableEnterConfirm: true, isActive },
     )
     const msg = enabled
-        ? '[↵]Enter 下一步'
-        : `请选取 ${min == max ? min : `${min}~${max}`} 个天赋`
+        ? '[↵]Enter Tiếp theo'
+        : `Hãy chọn ${min == max ? min : `${min}~${max}`} thiên phú`
     const handleSubmit = () => {
         if (enabled) return submit()
         // toastMsg(msg, 'pick-toast')
@@ -77,7 +77,7 @@ function TalentPick({ pulled }: TalentPickProps) {
                 selectedColor={colors.primary}
             >
                 <Text bold reverse>
-                    [␣]Space 选择天赋
+                    [␣]Space Chọn thiên phú
                 </Text>
             </Box>
             <Box flexDirection="column">

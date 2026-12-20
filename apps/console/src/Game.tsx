@@ -33,9 +33,9 @@ export function Container() {
 }
 
 /* prettier-ignore */
-const Loading = () => <Text>载入中...</Text>
+const Loading = () => <Text>Đang tải...</Text>
 const Saving = ({ active }: { active: boolean }) =>
-    active && <Text>保存中...</Text>
+    active && <Text>Đang lưu...</Text>
 const Escape = ({ onCancel }: { onCancel?: () => void }) => {
     const app = useApp()
     const selected = useSelect([
@@ -64,12 +64,12 @@ const Escape = ({ onCancel }: { onCancel?: () => void }) => {
                 borderStyle="single"
                 width={20}
             >
-                <Text>要退出吗？</Text>
+                <Text>Bạn muốn thoát?</Text>
                 <Box selected={selected === 0} marginTop={1}>
-                    <Text reverse={selected === 0}>[Y]es{'   '}是</Text>
+                    <Text reverse={selected === 0}>[Y]es{'   '}Có</Text>
                 </Box>
                 <Box selected={selected === 1}>
-                    <Text reverse={selected === 1}>[N]o{'    '}否</Text>
+                    <Text reverse={selected === 1}>[N]o{'    '}Không</Text>
                 </Box>
             </Box>
         </Box>

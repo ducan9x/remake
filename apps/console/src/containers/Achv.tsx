@@ -64,7 +64,7 @@ export function Achv() {
         <Box flexDirection="column" height="100%">
             <Box flexShrink={0} justifyContent="space-between" selected>
                 <Text reverse>[↵]Enter</Text>
-                <Text reverse>返回</Text>
+                <Text reverse>Quay lại</Text>
             </Box>
             <ScrollView
                 ref={scrollRef}
@@ -80,7 +80,7 @@ export function Achv() {
                         borderRight={false}
                         borderLeft={false}
                     >
-                        <Text bold>统计</Text>
+                        <Text bold>Thống kê</Text>
                     </Box>
                     <Box>
                         <Box
@@ -91,7 +91,7 @@ export function Achv() {
                             alignItems="center"
                         >
                             <Text color={grades[gtimes]} bold>
-                                已重开{stats.times}次
+                                Đã chơi lại {stats.times} lần
                             </Text>
                             <Text color={grades[gtimes]} dimColor>
                                 {rates.times[jtimes]}
@@ -105,7 +105,7 @@ export function Achv() {
                             alignItems="center"
                         >
                             <Text color={grades[gachv]} bold>
-                                已收集成就{stats.achv}个
+                                Đã sưu tầm {stats.achv} thành tựu
                             </Text>
                             <Text color={grades[gachv]} dimColor>
                                 {rates.achievement[jachv]}
@@ -119,7 +119,7 @@ export function Achv() {
                             alignItems="center"
                         >
                             <Text color={grades[gevent]} bold>
-                                事件收集率
+                                Tỷ lệ sự kiện
                             </Text>
                             <Text color={grades[gevent]} dimColor>
                                 {revent}
@@ -133,7 +133,7 @@ export function Achv() {
                             alignItems="center"
                         >
                             <Text color={grades[gtalent]} bold>
-                                天赋收集率
+                                Tỷ lệ thiên phú
                             </Text>
                             <Text color={grades[gtalent]} dimColor>
                                 {rtalent}
@@ -149,7 +149,7 @@ export function Achv() {
                         borderRight={false}
                         borderLeft={false}
                     >
-                        <Text bold>成就</Text>
+                        <Text bold>Thành tựu</Text>
                     </Box>
                     <Box flexDirection="column">
                         {chunksMap(sorted, 3, (chunks, index) => (

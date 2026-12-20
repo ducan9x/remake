@@ -1,18 +1,18 @@
-/** 特别鸣谢分组 */
+/** Nhóm cảm ơn đặc biệt */
 export enum SpecialThanksGroup {
     G1 = 1,
     G2 = 2,
 }
 
-/** 特别鸣谢 */
+/** Cảm ơn đặc biệt */
 export type SpecialThanks = {
-    /** 特别鸣谢分组 */
+    /** Nhóm cảm ơn đặc biệt */
     readonly group: SpecialThanksGroup
-    /** 名字 */
+    /** Tên */
     readonly name: string
-    /** 喊话 */
+    /** Lời nhắn */
     readonly comment?: string
-    /** 颜色 */
+    /** Màu */
     readonly color?: string
 }
 // @vt-types-end

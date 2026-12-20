@@ -17,7 +17,7 @@ function LogTalent({ id }: { id: number }) {
     return (
         <Box gap={1}>
             <Text bold color={grades[grade]}>
-                [天赋]
+                [Thiên phú]
             </Text>
             <Text bold color={grades[grade]}>
                 {name}
@@ -79,7 +79,7 @@ function LogAchievement({ id }: { id: number }) {
     return (
         <Box gap={1}>
             <Text bold color={grades[grade]}>
-                [成就]
+                [Thành tựu]
             </Text>
             <Text bold color={grades[grade]}>
                 {name}
@@ -102,7 +102,7 @@ function Log({ log, index }: { log: Log; index: number }) {
         <Box>
             <Box flexDirection="column" flexShrink={0} width={6}>
                 <Box justifyContent="flex-end" paddingRight={1}>
-                    <Text color={colors.primary}>{log.age}岁</Text>
+                    <Text color={colors.primary}>{log.age}t</Text>
                 </Box>
                 <Box
                     flexGrow={1}
@@ -229,9 +229,9 @@ export function Play() {
                 <Properties />
                 <Box flexDirection="column" selected={ended || auto}>
                     {ended ? (
-                        <Text reverse>[↵] 人生总结</Text>
+                        <Text reverse>[↵] Tổng kết</Text>
                     ) : (
-                        <Text reverse={auto}>[A]uto{'  '}自动</Text>
+                        <Text reverse={auto}>[A]uto{'  '}Tự động</Text>
                     )}
                 </Box>
             </Box>
